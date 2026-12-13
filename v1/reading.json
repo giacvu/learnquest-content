@@ -11,23 +11,3624 @@
         {
           "skill": "detail",
           "prompt": "What color was Nora's kite?",
-          "choices": ["Red", "Blue", "Yellow"],
+          "choices": [
+            "Red",
+            "Blue",
+            "Yellow"
+          ],
           "answer": 0,
           "explanation": "The story says Nora took her red kite to the park."
         },
         {
           "skill": "sequence",
           "prompt": "What happened right after the string slipped out of Nora's hands?",
-          "choices": ["The kite landed in a tree", "Ben found a stick", "Nora hugged Ben"],
+          "choices": [
+            "The kite landed in a tree",
+            "Ben found a stick",
+            "Nora hugged Ben"
+          ],
           "answer": 0,
           "explanation": "The kite sailed over the pond and landed in a tall tree."
         },
         {
           "skill": "vocabulary",
           "prompt": "In this story, the word \"gently\" means:",
-          "choices": ["Slowly and carefully", "Very loudly", "In a hurry"],
+          "choices": [
+            "Slowly and carefully",
+            "Very loudly",
+            "In a hurry"
+          ],
           "answer": 0,
           "explanation": "Ben lifted the kite down in a careful, soft way."
+        }
+      ]
+    },
+    {
+      "id": "x-a01",
+      "title": "Pip's Big Night",
+      "emoji": "🐢",
+      "isMystery": false,
+      "text": "Under the warm sand, a baby sea turtle named Pip wiggled out of her shell. Around her, dozens of brothers and sisters were tumbling out too. It was night, and the beach was quiet. Pip could not see the ocean yet, but she saw a soft silver glow on the water, made by the moon. \"This way!\" she thought. The little turtles crawled across the sand, flapping their tiny flippers. Some tripped and rolled over, but they kept going. At last a cool wave touched Pip's flippers. She paddled into the water and swam and swam. The ocean was huge, but Pip felt brave. She would swim for many days to find a safe place full of seaweed, where she could grow big and strong.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of this story about Pip?",
+          "choices": [
+            "A baby turtle hatches and swims to the sea",
+            "A turtle builds a nest on the beach",
+            "A turtle looks for her lost family"
+          ],
+          "answer": 0,
+          "explanation": "The story follows Pip from her shell in the sand to the ocean waves."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where was Pip before she hatched?",
+          "choices": [
+            "In the ocean water",
+            "Under the warm sand",
+            "Inside a cave"
+          ],
+          "answer": 1,
+          "explanation": "The story begins with Pip wiggling out of her shell under the warm sand."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Pip see that showed her the way?",
+          "choices": [
+            "A bright lighthouse",
+            "A line of footprints",
+            "A silver glow made by the moon"
+          ],
+          "answer": 2,
+          "explanation": "Pip saw a soft silver glow on the water, made by the moon."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happened right after the turtles crawled across the sand?",
+          "choices": [
+            "Pip rolled over",
+            "A cool wave touched Pip's flippers",
+            "Pip found seaweed"
+          ],
+          "answer": 1,
+          "explanation": "After the crawl, a cool wave touched Pip's flippers at last."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"tumbling\" means:",
+          "choices": [
+            "sleeping quietly",
+            "swimming fast",
+            "falling and rolling around"
+          ],
+          "answer": 2,
+          "explanation": "The turtles were tumbling out of the sand, rolling and wiggling as they came out."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"paddled\" means:",
+          "choices": [
+            "moved through water with her flippers",
+            "jumped high into the air",
+            "dug into the sand"
+          ],
+          "answer": 0,
+          "explanation": "Pip paddled into the water and swam, using her flippers."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Pip head toward the silver glow?",
+          "choices": [
+            "She was afraid of the dark",
+            "She wanted to find food on the beach",
+            "The glow showed where the ocean was"
+          ],
+          "answer": 2,
+          "explanation": "The glow was on the water, so it showed Pip where the ocean was."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What does the story show about Pip?",
+          "choices": [
+            "She is sleepy",
+            "She is brave and determined",
+            "She is lost"
+          ],
+          "answer": 1,
+          "explanation": "Pip kept going and felt brave even though the ocean was huge."
+        }
+      ]
+    },
+    {
+      "id": "x-a02",
+      "title": "The Fox Family's First Lesson",
+      "emoji": "🦊",
+      "isMystery": false,
+      "text": "Mama Fox woke up just as the sun slipped behind the hills. Inside the den, her four kits were tumbling over each other. \"Time for your first lesson,\" she said softly. The kits followed her to the edge of the meadow. Mama Fox crouched low, and her bushy tail lay flat on the grass. \"Listen first,\" she whispered. \"Then pounce.\" The smallest kit, Rusty, perked up his big ears. He heard a tiny rustle under the leaves. He wiggled his back end, jumped, and landed with his paws on a grasshopper! It hopped away, and Rusty tumbled into the clover. His brothers and sisters giggled. Mama Fox nuzzled him. \"Well done,\" she said. \"Next time you will catch it.\" Then the family trotted home under the stars.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best title for the big idea of this story?",
+          "choices": [
+            "Foxes sleep all day long",
+            "Mama Fox teaches her kits to hunt",
+            "Rusty gets lost in the meadow"
+          ],
+          "answer": 1,
+          "explanation": "Mama Fox gives her kits a first lesson, and Rusty tries to catch a grasshopper."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Mama Fox tell the kits to do first?",
+          "choices": [
+            "Pounce",
+            "Run home",
+            "Listen"
+          ],
+          "answer": 2,
+          "explanation": "She whispered, \"Listen first,\" and only then said to pounce."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Rusty land on with his paws?",
+          "choices": [
+            "A grasshopper",
+            "A mouse",
+            "A clover flower"
+          ],
+          "answer": 0,
+          "explanation": "Rusty jumped and landed with his paws on a grasshopper, but it hopped away."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happened last in the story?",
+          "choices": [
+            "Rusty heard a rustle",
+            "The family trotted home",
+            "Mama Fox woke up"
+          ],
+          "answer": 1,
+          "explanation": "The story ends with the family trotting home under the stars."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"crouched\" means:",
+          "choices": [
+            "jumped up high",
+            "ran away fast",
+            "bent low to the ground"
+          ],
+          "answer": 2,
+          "explanation": "Mama Fox crouched low with her tail flat on the grass, staying close to the ground."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"nuzzled\" means:",
+          "choices": [
+            "gently rubbed with her nose",
+            "loudly scolded",
+            "walked away from"
+          ],
+          "answer": 0,
+          "explanation": "Mama Fox nuzzled Rusty and spoke kindly, so it was a gentle, loving touch."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the fox family get up as the sun was setting?",
+          "choices": [
+            "They were afraid of the sun",
+            "Foxes are often busy at night",
+            "They wanted breakfast at noon"
+          ],
+          "answer": 1,
+          "explanation": "The family woke at sunset and went home under the stars, so they are active at night."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How did Mama Fox feel about Rusty's try?",
+          "choices": [
+            "Angry",
+            "Bored",
+            "Proud and kind"
+          ],
+          "answer": 2,
+          "explanation": "She said \"Well done\" and nuzzled him, which shows she was proud and kind."
+        }
+      ]
+    },
+    {
+      "id": "x-a03",
+      "title": "Birds on the Move",
+      "emoji": "🐦",
+      "isMystery": false,
+      "text": "Many birds fly very far when the weather turns cold. This trip is called migration. In autumn, the days get shorter and food such as insects becomes hard to find. So birds fly south to warmer places. In spring they fly back north to build nests and raise chicks. Some birds travel in a V shape. The bird in front cuts through the wind, which makes it easier for the birds behind. They take turns being the leader. Birds use many clues to find their way, including the sun, the stars, and mountains or rivers they can see below. The Arctic tern makes the longest trip of all. It flies from the top of the world to the bottom and back again, a journey of tens of thousands of miles each year.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the passage about migration?",
+          "choices": [
+            "How to build a bird nest",
+            "What birds eat in the summer",
+            "Why birds migrate and how they find their way"
+          ],
+          "answer": 2,
+          "explanation": "The passage explains why birds make long trips and how they find their way."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Why do many birds fly south in autumn?",
+          "choices": [
+            "Food such as insects is hard to find",
+            "They want to see new places",
+            "The sun is too hot"
+          ],
+          "answer": 0,
+          "explanation": "In autumn, food like insects becomes hard to find, so birds go south."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Which bird makes the longest trip of all?",
+          "choices": [
+            "The robin",
+            "The Arctic tern",
+            "The goose"
+          ],
+          "answer": 1,
+          "explanation": "The passage says the Arctic tern makes the longest trip of all."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What do birds do after they spend the cold season in the south?",
+          "choices": [
+            "Lay eggs in the south",
+            "Stop flying forever",
+            "Fly back north in spring"
+          ],
+          "answer": 2,
+          "explanation": "In spring they fly back north to build nests and raise chicks."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"migration\" means:",
+          "choices": [
+            "a long trip animals make each year",
+            "a nest made of twigs",
+            "a loud bird song"
+          ],
+          "answer": 0,
+          "explanation": "The text calls the long trip birds take when it turns cold migration."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"autumn\" means:",
+          "choices": [
+            "the hottest season",
+            "the season before winter",
+            "the season of flowers"
+          ],
+          "answer": 1,
+          "explanation": "Autumn is when days get shorter and the weather turns cold, just before winter."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why do V-shaped flocks take turns having a leader?",
+          "choices": [
+            "Flying in front is harder work, so they share it",
+            "They want to play a game",
+            "They forget the way"
+          ],
+          "answer": 0,
+          "explanation": "The front bird cuts through the wind, so taking turns shares the hard job."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What would be hardest for a bird that stayed in a cold place all winter?",
+          "choices": [
+            "Building a nest",
+            "Finding enough food to eat",
+            "Seeing the stars"
+          ],
+          "answer": 1,
+          "explanation": "Insects are hard to find when it is cold, which is why birds leave."
+        }
+      ]
+    },
+    {
+      "id": "x-a04",
+      "title": "The Nibbled Garden",
+      "emoji": "🥬",
+      "isMystery": true,
+      "text": "Nora loved her little garden. One morning she found her lettuce leaves chewed down to stubs. \"Who did this?\" she asked. Grandpa knelt beside her. \"Let's be detectives,\" he said. Nora looked carefully. In the soft dirt were small tracks, each with four toes and two big back feet. The tracks came in pairs, with long gaps between them, as if the visitor had hopped. Near the fence, she found a tuft of soft gray fur and a little hole dug underneath. The nibbles on the carrots were neat and slanted, as if made by small, sharp front teeth. Nora looked at all her clues and grinned. \"I know who our visitor is, Grandpa!\" she said. \"And I think we can share a few carrots.\"",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the story about Nora and the garden?",
+          "choices": [
+            "Nora uses clues to find out who nibbled her garden",
+            "Nora plants a new garden",
+            "Grandpa builds a fence"
+          ],
+          "answer": 0,
+          "explanation": "Nora and Grandpa look at tracks, fur, and nibbles to solve a garden mystery."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Nora find near the fence?",
+          "choices": [
+            "A broken flowerpot",
+            "A muddy boot",
+            "A tuft of gray fur and a hole"
+          ],
+          "answer": 2,
+          "explanation": "Near the fence she found soft gray fur and a little hole dug underneath."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did the nibbles on the carrots look like?",
+          "choices": [
+            "Big and ragged",
+            "Neat and slanted",
+            "Round and wet"
+          ],
+          "answer": 1,
+          "explanation": "The carrot nibbles were neat and slanted, made by small sharp teeth."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Nora see first?",
+          "choices": [
+            "The lettuce chewed down to stubs",
+            "The hole near the fence",
+            "The small tracks in the dirt"
+          ],
+          "answer": 0,
+          "explanation": "She first found the chewed lettuce, and then she and Grandpa went looking for clues."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"stubs\" means:",
+          "choices": [
+            "tall green stems",
+            "big juicy leaves",
+            "short leftover pieces"
+          ],
+          "answer": 2,
+          "explanation": "The lettuce was chewed down, so only short leftover pieces were left."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"tuft\" means:",
+          "choices": [
+            "a long rope",
+            "a small bunch of hair",
+            "a flat stone"
+          ],
+          "answer": 1,
+          "explanation": "A tuft of soft gray fur is a small bunch of fur."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Using the clues, who most likely nibbled the garden?",
+          "choices": [
+            "A deer",
+            "A big dog",
+            "A rabbit"
+          ],
+          "answer": 2,
+          "explanation": "Hopping tracks, soft gray fur, a hole under the fence, and small sharp teeth all point to a rabbit."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How did the visitor probably get into the garden?",
+          "choices": [
+            "It dug a hole under the fence",
+            "It climbed over a tall gate",
+            "Grandpa let it in"
+          ],
+          "answer": 0,
+          "explanation": "Nora found a little hole dug underneath the fence."
+        }
+      ]
+    },
+    {
+      "id": "x-a05",
+      "title": "Why Cats Purr",
+      "emoji": "🐱",
+      "isMystery": false,
+      "text": "Have you ever felt a cat purr? It is a soft, rumbling sound that comes from deep in the cat's throat. Kittens learn to purr when they are only a few days old. Their mother purrs too, and the sound tells the kittens, \"I am here.\" Cats often purr when they are happy, such as when they are being petted or curled up in a warm lap. But cats may also purr when they feel nervous or sore. Scientists think the gentle shaking of a purr may help a cat calm down and feel better. A cat makes this sound both when it breathes in and when it breathes out, so the purr never seems to stop. The next time a cat purrs, you will know it is saying something, even without words.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the passage about purring?",
+          "choices": [
+            "How to take care of kittens",
+            "The reasons cats purr",
+            "Which cats make the best pets"
+          ],
+          "answer": 1,
+          "explanation": "The passage explains what purring is and why cats do it."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where does the purring sound come from?",
+          "choices": [
+            "Deep in the cat's throat",
+            "The cat's tail",
+            "The cat's paws"
+          ],
+          "answer": 0,
+          "explanation": "The first lines say the rumbling comes from deep in the cat's throat."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What does a mother cat's purr tell her kittens?",
+          "choices": [
+            "Time to sleep",
+            "Go find food",
+            "I am here"
+          ],
+          "answer": 2,
+          "explanation": "The text says the sound tells the kittens, \"I am here.\""
+        },
+        {
+          "skill": "sequence",
+          "prompt": "When do cats first learn to purr?",
+          "choices": [
+            "When they are only a few days old",
+            "When they are grown-up cats",
+            "After they are one year old"
+          ],
+          "answer": 0,
+          "explanation": "Kittens learn to purr when they are only a few days old."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"rumbling\" means:",
+          "choices": [
+            "bright and shiny",
+            "low and deep",
+            "sharp and loud"
+          ],
+          "answer": 1,
+          "explanation": "A rumbling sound from deep in the throat is low and deep, like a soft engine."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"nervous\" means:",
+          "choices": [
+            "very sleepy",
+            "full of joy",
+            "a little worried"
+          ],
+          "answer": 2,
+          "explanation": "The text puts nervous next to sore as a not-so-happy time when a cat might purr."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Does a purring cat always feel happy?",
+          "choices": [
+            "No, it may also be nervous or sore",
+            "Yes, always",
+            "Only when it is sleeping"
+          ],
+          "answer": 0,
+          "explanation": "The passage says cats may also purr when they feel nervous or sore."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why does the purr seem as if it never stops?",
+          "choices": [
+            "The cat never closes its mouth",
+            "The cat makes it as it breathes in and out",
+            "The cat is always happy"
+          ],
+          "answer": 1,
+          "explanation": "A cat purrs both when it breathes in and when it breathes out."
+        }
+      ]
+    },
+    {
+      "id": "x-a06",
+      "title": "Willow Takes Flight",
+      "emoji": "🦉",
+      "isMystery": false,
+      "text": "Dr. Lin found the little owl at the edge of the road. One wing hung low, and she could not fly. Dr. Lin wrapped her in a soft towel and carried her to the wildlife clinic. She named the owl Willow. For three weeks, Willow rested in a quiet room with dim light. She ate special owl food, and Dr. Lin checked her wing each day. Slowly, the wing grew strong. Then Willow practiced flapping in a big, tall cage. On a calm, starry evening, Dr. Lin carried Willow to a field near the woods. She opened the door. Willow blinked, spread her wide wings, and glided silently into the dark trees. Dr. Lin smiled. \"Goodbye, brave girl,\" she whispered.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the story about Willow?",
+          "choices": [
+            "Dr. Lin builds a new clinic",
+            "Willow flies to Dr. Lin's house",
+            "Dr. Lin helps a hurt owl get well and sets her free"
+          ],
+          "answer": 2,
+          "explanation": "Dr. Lin cares for Willow until her wing heals and then lets her go."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was wrong with Willow?",
+          "choices": [
+            "She was hungry",
+            "Her wing was hurt",
+            "She was lost in the woods"
+          ],
+          "answer": 1,
+          "explanation": "One wing hung low, and she could not fly."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How long did Willow rest at the clinic?",
+          "choices": [
+            "Three weeks",
+            "Three days",
+            "Three months"
+          ],
+          "answer": 0,
+          "explanation": "The story says Willow rested for three weeks."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happened right before Dr. Lin opened the door?",
+          "choices": [
+            "Willow ate her food",
+            "Dr. Lin found Willow",
+            "Dr. Lin carried Willow to a field"
+          ],
+          "answer": 2,
+          "explanation": "Dr. Lin carried Willow to a field near the woods, and then she opened the door."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"glided\" means:",
+          "choices": [
+            "flew smoothly and quietly",
+            "hopped and stumbled",
+            "swam across"
+          ],
+          "answer": 0,
+          "explanation": "Willow glided silently into the trees, flying smoothly without a sound."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"clinic\" means:",
+          "choices": [
+            "a loud party",
+            "a place where hurt animals are cared for",
+            "a tall tree"
+          ],
+          "answer": 1,
+          "explanation": "Dr. Lin took Willow to the clinic to rest and have her wing checked."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Dr. Lin keep the room quiet and dim?",
+          "choices": [
+            "She wanted to hide Willow",
+            "She was saving money on lights",
+            "Willow needed calm rest to heal"
+          ],
+          "answer": 2,
+          "explanation": "Willow was hurt, so a quiet, dim room helped her rest."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Dr. Lin set Willow free near the woods?",
+          "choices": [
+            "The woods are a good wild home for an owl",
+            "Dr. Lin lived in the woods",
+            "She wanted Willow to stay close by"
+          ],
+          "answer": 0,
+          "explanation": "Willow glided into the dark trees, where a wild owl belongs."
+        }
+      ]
+    },
+    {
+      "id": "x-a07",
+      "title": "Seeds on the Go",
+      "emoji": "🌱",
+      "isMystery": false,
+      "text": "A seed cannot walk, but it can still go on a trip! Seeds need room to grow, so plants have clever ways to send them away. Some seeds, like those of the dandelion, have fluffy parts that work like tiny parachutes. The wind carries them far across fields. Other seeds, called burrs, have little hooks. They stick to a dog's fur or your socks and ride along until they fall off. Some seeds are inside tasty fruit. A bird eats the berry, flies away, and later drops the seeds in a new place. Coconuts can float on ocean waves for weeks before they wash up on a faraway beach. Where a seed lands, it may sprout into a new plant, and the trip begins again.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the passage about seeds?",
+          "choices": [
+            "The different ways seeds travel to new places",
+            "How to plant a garden",
+            "Why dandelions are yellow"
+          ],
+          "answer": 0,
+          "explanation": "The passage lists wind, fur, birds, and water as ways seeds travel."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What helps dandelion seeds fly through the air?",
+          "choices": [
+            "Tiny wings",
+            "Fluffy parts like parachutes",
+            "Little hooks"
+          ],
+          "answer": 1,
+          "explanation": "Dandelion seeds have fluffy parts that work like tiny parachutes."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What do burrs have that lets them ride on fur?",
+          "choices": [
+            "Fluffy tops",
+            "Sweet juice",
+            "Little hooks"
+          ],
+          "answer": 2,
+          "explanation": "Burrs have little hooks that stick to fur and socks."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happens after a bird eats a berry?",
+          "choices": [
+            "The seeds float on waves",
+            "The bird eats the whole plant",
+            "The bird flies away and later drops the seeds"
+          ],
+          "answer": 2,
+          "explanation": "The bird flies away, and later it drops the seeds in a new place."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"clever\" means:",
+          "choices": [
+            "very old",
+            "smart and skillful",
+            "very loud"
+          ],
+          "answer": 1,
+          "explanation": "Plants have clever ways to send seeds away, meaning smart and skillful ways."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"sprout\" means:",
+          "choices": [
+            "begin to grow",
+            "fall asleep",
+            "float away"
+          ],
+          "answer": 0,
+          "explanation": "A seed that lands may sprout into a new plant, which means it starts to grow."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why might coconut trees grow on faraway beaches?",
+          "choices": [
+            "Birds plant them there",
+            "Coconuts can float there on ocean waves",
+            "Wind carries them through the air"
+          ],
+          "answer": 1,
+          "explanation": "Coconuts float on waves for weeks and wash up on faraway beaches."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why might you find burrs on your socks after a walk?",
+          "choices": [
+            "You dropped them there",
+            "Burrs are made of cloth",
+            "Burrs stick to things that brush past them"
+          ],
+          "answer": 2,
+          "explanation": "Burrs have little hooks that stick to fur and socks."
+        }
+      ]
+    },
+    {
+      "id": "x-a08",
+      "title": "Who Built the Dam?",
+      "emoji": "🦫",
+      "isMystery": true,
+      "text": "Sam and his sister Bea hiked to Maple Creek. Yesterday the creek was only a quiet trickle. Today a wall of sticks and mud blocked the water, and a little pond was growing behind it. \"Who built this?\" asked Bea. Sam crouched down. He picked up a stick. One end was chewed into a sharp point, with tooth marks all over it. Nearby, tall tree stumps stood with the wood gnawed into the shape of an hourglass. In the mud was a wide, flat mark, as if something had dragged a paddle. Just then, SPLASH! A loud slap rang across the pond, the sound of something flat hitting the water. Bea looked up, but only ripples were left. \"I think I know our builder,\" Sam whispered.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the story about the creek?",
+          "choices": [
+            "Sam and Bea go fishing",
+            "Sam and Bea use clues to find who built the dam",
+            "Sam and Bea build a pond"
+          ],
+          "answer": 1,
+          "explanation": "The children look at chewed sticks, stumps, and marks to figure out the builder."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was special about the stick Sam picked up?",
+          "choices": [
+            "It was painted yellow",
+            "It was very long",
+            "One end was chewed to a sharp point"
+          ],
+          "answer": 2,
+          "explanation": "Sam found a stick with one end chewed to a sharp point."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did the children hear at the pond?",
+          "choices": [
+            "A loud slap on the water",
+            "A bird singing",
+            "A truck honking"
+          ],
+          "answer": 0,
+          "explanation": "A loud slap rang across the pond, like something flat hitting the water."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Sam do right after he crouched down?",
+          "choices": [
+            "He heard a splash",
+            "He picked up a stick",
+            "He swam in the pond"
+          ],
+          "answer": 1,
+          "explanation": "Sam crouched down and then picked up a stick."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"gnawed\" means:",
+          "choices": [
+            "chewed on again and again",
+            "painted brightly",
+            "washed clean"
+          ],
+          "answer": 0,
+          "explanation": "The stumps had tooth marks, so the wood was chewed on again and again."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"trickle\" means:",
+          "choices": [
+            "a huge wave",
+            "a deep hole",
+            "a very small flow of water"
+          ],
+          "answer": 2,
+          "explanation": "The creek was quiet before the dam, only a very small flow of water."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Using the clues, who most likely built the dam?",
+          "choices": [
+            "A beaver",
+            "A duck",
+            "A deer"
+          ],
+          "answer": 0,
+          "explanation": "Chewed sticks, gnawed stumps, a flat paddle-like mark, and a tail slap all point to a beaver."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did a pond start to grow behind the wall?",
+          "choices": [
+            "It rained all night",
+            "Bea dug a hole",
+            "The wall of sticks and mud held the water back"
+          ],
+          "answer": 2,
+          "explanation": "The wall blocked the creek, so the water gathered behind it."
+        }
+      ]
+    },
+    {
+      "id": "x-a09",
+      "title": "The Bee Next Door",
+      "emoji": "🐝",
+      "isMystery": false,
+      "text": "In the old apple tree lived a hive of bees, and Mina was their neighbor. Every morning she waved to them from her window. One sunny day, she watched a bee named Bo land on a daisy. Bo's legs were covered with yellow dust. \"That is pollen,\" Mina's mom explained. Bo flew back to the hive and began to dance in a little circle, then wiggled in a line. \"She is telling her friends where the flowers are,\" said Mom. Soon many bees zoomed toward the daisies. Mina grinned. \"Bo is a good neighbor,\" she said. \"She shares her news!\" That evening, Mina left a small bowl of water with pebbles by the tree, so the bees could sip safely. The hive hummed softly, as if to say thank you.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the story about Mina and Bo?",
+          "choices": [
+            "Mina plants a field of daisies",
+            "Bees live in apple trees",
+            "Mina learns how a bee shares news about flowers"
+          ],
+          "answer": 2,
+          "explanation": "Mina watches Bo dance to tell the other bees where the flowers are."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What covered Bo's legs?",
+          "choices": [
+            "Yellow pollen",
+            "Water drops",
+            "Apple blossoms"
+          ],
+          "answer": 0,
+          "explanation": "Bo's legs were covered with yellow dust, which Mom called pollen."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Mina leave by the tree?",
+          "choices": [
+            "A bowl of honey",
+            "A bowl of water with pebbles",
+            "A basket of daisies"
+          ],
+          "answer": 1,
+          "explanation": "Mina left a small bowl of water with pebbles by the tree."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Bo do right after she flew back to the hive?",
+          "choices": [
+            "She danced",
+            "She sipped water",
+            "She landed on a daisy"
+          ],
+          "answer": 0,
+          "explanation": "Bo flew back to the hive and began to dance in a little circle."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"pollen\" means:",
+          "choices": [
+            "a kind of honey",
+            "a sharp stinger",
+            "yellow dust from flowers"
+          ],
+          "answer": 2,
+          "explanation": "Mom said the yellow dust on Bo's legs is pollen from the flower."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"hummed\" means:",
+          "choices": [
+            "shouted loudly",
+            "made a soft, steady sound",
+            "stopped moving"
+          ],
+          "answer": 1,
+          "explanation": "The hive hummed softly, like a quiet buzzing thank you."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Mina put pebbles in the water?",
+          "choices": [
+            "To make the water colder",
+            "So the bees could stand on them and sip safely",
+            "To keep the bowl heavy"
+          ],
+          "answer": 1,
+          "explanation": "The pebbles gave the bees a safe place to stand while they sipped."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did many bees fly to the daisies?",
+          "choices": [
+            "Bo's dance told them where the flowers were",
+            "They heard Mina calling",
+            "It started to rain"
+          ],
+          "answer": 0,
+          "explanation": "Mom said the dance told her friends where the flowers were, and then they zoomed there."
+        }
+      ]
+    },
+    {
+      "id": "x-a10",
+      "title": "Tides Come and Go",
+      "emoji": "🌊",
+      "isMystery": false,
+      "text": "If you visit the beach, you may notice the water moves up and down during the day. These changes are called tides. At high tide, the water climbs high up the sand. At low tide, the water slides back and shows more of the beach. Tides happen mostly because of the moon. The moon pulls gently on the ocean, and the water bulges toward it. Most places have two high tides and two low tides each day. Low tide is a great time to explore. You might find shells, crabs hiding under rocks, and small pools of water left behind called tide pools. Starfish and snails live in these pools. But watch the clock, because the water always comes back!",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of the passage about tides?",
+          "choices": [
+            "How to build a sandcastle",
+            "What tides are and what causes them",
+            "Why the moon is bright"
+          ],
+          "answer": 1,
+          "explanation": "The passage explains tides, their cause, and what you can see at low tide."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What mostly causes tides?",
+          "choices": [
+            "The wind",
+            "Hot sunshine",
+            "The moon's pull"
+          ],
+          "answer": 2,
+          "explanation": "The text says tides happen mostly because the moon pulls on the ocean."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How many high tides do most places have each day?",
+          "choices": [
+            "Two",
+            "One",
+            "Five"
+          ],
+          "answer": 0,
+          "explanation": "Most places have two high tides and two low tides each day."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What always happens after low tide?",
+          "choices": [
+            "The moon disappears",
+            "The tide pools grow bigger",
+            "The water comes back in"
+          ],
+          "answer": 2,
+          "explanation": "The passage ends by saying the water always comes back."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"bulges\" means:",
+          "choices": [
+            "gets smaller",
+            "swells outward",
+            "dries up"
+          ],
+          "answer": 1,
+          "explanation": "The water bulges toward the moon, meaning it swells outward."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"explore\" means:",
+          "choices": [
+            "look around to discover things",
+            "sleep in the sun",
+            "run away"
+          ],
+          "answer": 0,
+          "explanation": "At low tide you can explore, looking around to find shells, crabs, and tide pools."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why is low tide a good time to look for crabs and shells?",
+          "choices": [
+            "The water is warmer",
+            "The crabs are louder",
+            "More of the beach is uncovered"
+          ],
+          "answer": 2,
+          "explanation": "At low tide the water slides back and shows more of the beach."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why should you watch the clock when you explore tide pools?",
+          "choices": [
+            "The pools close at noon",
+            "The water will come back in",
+            "The shells disappear"
+          ],
+          "answer": 1,
+          "explanation": "The water always comes back, so you need to leave in time."
+        }
+      ]
+    },
+    {
+      "id": "x-b01",
+      "title": "Grandma's Spring Rolls",
+      "emoji": "🥟",
+      "isMystery": false,
+      "text": "On Sunday, Linh went to Grandma Ba's kitchen. The table was covered with rice paper, pink shrimp, crunchy lettuce, and fresh mint. \"Today you will learn to roll,\" said Grandma. First, Linh dipped a sheet of rice paper in warm water until it turned soft. Next, she laid lettuce, shrimp, and noodles in the middle. Then she folded in the sides and rolled it tight. Her first roll fell apart and spilled noodles on the plate. Linh frowned. \"Do not worry,\" Grandma said with a smile. \"My first roll looked like a squashed hat.\" Linh tried again, and again. By the fifth roll, hers looked just as neat as Grandma's. The family ate together and dipped the rolls in sweet sauce. \"Next week,\" said Grandma, \"you can teach your cousin.\" Linh grinned. She could not wait.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of this story about Linh and Grandma?",
+          "choices": [
+            "Linh loses her grandmother's recipe book",
+            "Linh learns to roll spring rolls with Grandma's help",
+            "Linh buys fresh mint at the market"
+          ],
+          "answer": 1,
+          "explanation": "Grandma teaches Linh each step, and Linh keeps trying until her rolls look neat."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Linh dip the rice paper in?",
+          "choices": [
+            "Warm water",
+            "Sweet sauce",
+            "Cold milk"
+          ],
+          "answer": 0,
+          "explanation": "The story says Linh dipped the rice paper in warm water until it turned soft."
+        },
+        {
+          "skill": "detail",
+          "prompt": "By which roll did Linh's spring roll look as neat as Grandma's?",
+          "choices": [
+            "The first roll",
+            "The second roll",
+            "The fifth roll"
+          ],
+          "answer": 2,
+          "explanation": "The text says that by the fifth roll, hers looked just as neat as Grandma's."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Grandma say her first roll looked like a squashed hat?",
+          "choices": [
+            "She wanted to tease Linh",
+            "She wanted Linh to feel better about her mistake",
+            "She forgot how to roll"
+          ],
+          "answer": 1,
+          "explanation": "Grandma said it kindly, with a smile, right after Linh frowned at her messy roll."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How does Linh most likely feel at the end of the story?",
+          "choices": [
+            "Proud and excited",
+            "Bored and sleepy",
+            "Angry and tired"
+          ],
+          "answer": 0,
+          "explanation": "Linh grins and cannot wait to teach her cousin, so she feels proud and excited."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"frowned\" means:",
+          "choices": [
+            "Laughed out loud",
+            "Fell asleep",
+            "Made an unhappy face"
+          ],
+          "answer": 2,
+          "explanation": "Linh was unhappy that her first roll fell apart, so she made an unhappy face."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"neat\" means:",
+          "choices": [
+            "Tidy and well made",
+            "Very hot",
+            "Hard to find"
+          ],
+          "answer": 0,
+          "explanation": "Linh's later rolls looked tidy and well made, just like Grandma's."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Linh do right after she dipped the rice paper in water?",
+          "choices": [
+            "She folded in the sides",
+            "She laid lettuce, shrimp, and noodles in the middle",
+            "She dipped the roll in sauce"
+          ],
+          "answer": 1,
+          "explanation": "The text says that next she laid lettuce, shrimp, and noodles in the middle."
+        }
+      ]
+    },
+    {
+      "id": "x-b02",
+      "title": "The Case of the Lost Lunchbox",
+      "emoji": "🍱",
+      "isMystery": true,
+      "text": "At lunch time, Mia opened her cubby. Her red lunchbox was gone! On the floor lay one apple slice. \"Did anyone see it?\" she asked. Ben looked up from his seat. \"I heard a loud thump this morning,\" he said. \"Someone was in a hurry.\" Mia looked around the room. Sam's lunchbox sat on his own desk, so it was not his. Mr. Reed's desk was tidy, except for a tall stack of papers with a bit of red peeking out at the bottom. Mia walked over and lifted the pile. There was her lunchbox! Ben's face turned red. \"I found it on the floor and put it there to keep it safe,\" he said. \"Then I forgot to tell you. I'm sorry!\" Mia gave him a big smile. \"Thank you for keeping it safe,\" she said.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of the lunchbox mystery?",
+          "choices": [
+            "Ben wins a game at recess",
+            "Mia forgets her lunch at home",
+            "Mia finds her missing lunchbox by noticing clues"
+          ],
+          "answer": 2,
+          "explanation": "Mia looks around, spots the red corner under the papers, and finds her lunchbox."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was lying on the floor of Mia's cubby?",
+          "choices": [
+            "One apple slice",
+            "A red crayon",
+            "A torn note"
+          ],
+          "answer": 0,
+          "explanation": "The story says that on the floor lay one apple slice."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where did Mia find her lunchbox?",
+          "choices": [
+            "In Sam's backpack",
+            "Under a stack of papers on Mr. Reed's desk",
+            "Behind the bookcase"
+          ],
+          "answer": 1,
+          "explanation": "Mia lifted the tall stack of papers on Mr. Reed's desk and found it there."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What most likely made the loud thump Ben heard?",
+          "choices": [
+            "A door slamming",
+            "A chair tipping over",
+            "The lunchbox falling to the floor"
+          ],
+          "answer": 2,
+          "explanation": "Ben later said he found the lunchbox on the floor, so the thump was it falling."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How did Ben probably feel when Mia lifted the pile?",
+          "choices": [
+            "Embarrassed that he forgot to tell her",
+            "Angry at Mia",
+            "Bored with the game"
+          ],
+          "answer": 0,
+          "explanation": "His face turned red and he said sorry for forgetting, so he felt embarrassed."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"tidy\" means:",
+          "choices": [
+            "Dirty",
+            "Neat and in order",
+            "Very loud"
+          ],
+          "answer": 1,
+          "explanation": "Mr. Reed's desk was neat and in order, except for the stack of papers."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"hurry\" means:",
+          "choices": [
+            "Feeling sleepy",
+            "Feeling hungry",
+            "Needing to move fast"
+          ],
+          "answer": 2,
+          "explanation": "Someone in a hurry was moving fast, which is why the lunchbox fell."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Mia do just before she lifted the pile of papers?",
+          "choices": [
+            "She hugged Ben",
+            "She walked over to Mr. Reed's desk",
+            "She asked Sam for help"
+          ],
+          "answer": 1,
+          "explanation": "The text says Mia walked over to the desk and then lifted the pile."
+        }
+      ]
+    },
+    {
+      "id": "x-b03",
+      "title": "Leo's Big Box of Blocks",
+      "emoji": "🧱",
+      "isMystery": false,
+      "text": "On his first day at Oak Street School, Leo carried a big box of colorful blocks. At recess he built a tall tower, but he held the box close and did not let anyone touch it. The other children watched from far away. Leo felt lonely. Then a girl named Priya sat down. \"That tower is amazing,\" she said. \"May I add one block?\" Leo gripped the box. Then he remembered how his old friends back home used to share. Slowly, he slid the box toward her. \"Pick any color,\" he said. Soon five children were building a castle together. It grew so tall that it wobbled. They all laughed when it tumbled down. \"Let's build it again!\" said Leo. This time he did not hold the box tight. He was not lonely anymore.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main lesson of Leo's first day at school?",
+          "choices": [
+            "Sharing helps you make new friends",
+            "Tall towers are hard to build",
+            "Recess is the best part of school"
+          ],
+          "answer": 0,
+          "explanation": "Leo shared his blocks, and soon he had friends and was not lonely anymore."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Leo bring to school?",
+          "choices": [
+            "A bag of crayons",
+            "A toy castle",
+            "A big box of colorful blocks"
+          ],
+          "answer": 2,
+          "explanation": "The story begins with Leo carrying a big box of colorful blocks."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Who asked if she could add a block to the tower?",
+          "choices": [
+            "Sam",
+            "Priya",
+            "Mia"
+          ],
+          "answer": 1,
+          "explanation": "A girl named Priya sat down and asked, \"May I add one block?\""
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the other children watch Leo from far away?",
+          "choices": [
+            "They did not like towers",
+            "Leo held the box close and did not let anyone touch it",
+            "They were told to stay away"
+          ],
+          "answer": 1,
+          "explanation": "Leo would not let anyone touch his box, so the children kept their distance."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why was Leo not lonely at the end?",
+          "choices": [
+            "His old friends came to visit",
+            "The recess bell rang",
+            "He had new friends to play with"
+          ],
+          "answer": 2,
+          "explanation": "Five children built the castle with him, and they wanted to build it again."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"gripped\" means:",
+          "choices": [
+            "Held tightly",
+            "Dropped",
+            "Painted"
+          ],
+          "answer": 0,
+          "explanation": "Leo did not want to share yet, so he held the box tightly."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"tumbled\" means:",
+          "choices": [
+            "Grew taller",
+            "Fell down",
+            "Shined"
+          ],
+          "answer": 1,
+          "explanation": "The castle wobbled and then fell down, and the children laughed."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happened after the castle grew very tall?",
+          "choices": [
+            "Leo took the box home",
+            "Priya sat down next to Leo",
+            "It wobbled and tumbled down"
+          ],
+          "answer": 2,
+          "explanation": "The text says it grew so tall that it wobbled, and then it tumbled down."
+        }
+      ]
+    },
+    {
+      "id": "x-b04",
+      "title": "Our School Garden",
+      "emoji": "🌱",
+      "isMystery": false,
+      "text": "Many schools have a garden where students learn how plants grow. First, the class chooses a sunny spot, because plants need light. Next, they dig the soil and mix in compost, which is made from old leaves and fruit peels. Then they plant seeds in rows and add water. Every day, students check for weeds, which are plants that grow where no one wants them. After a few weeks, tiny green shoots poke out of the soil. Worms help the garden by making little tunnels that let air and water reach the roots. When the vegetables are ripe, the class picks them. Some are eaten at lunch, and some are given to families who need food. A garden teaches patience and teamwork.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of this passage about school gardens?",
+          "choices": [
+            "Worms are the best garden helpers",
+            "How a school garden is grown and what it teaches",
+            "Gardens only grow in summer"
+          ],
+          "answer": 1,
+          "explanation": "The passage walks through the steps of a school garden and ends with what it teaches."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What is compost made from?",
+          "choices": [
+            "Old leaves and fruit peels",
+            "Sand and small rocks",
+            "Seeds and water"
+          ],
+          "answer": 0,
+          "explanation": "The text says compost is made from old leaves and fruit peels."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How do worms help the garden?",
+          "choices": [
+            "They eat the vegetables",
+            "They pull weeds from the rows",
+            "They make tunnels so air and water reach the roots"
+          ],
+          "answer": 2,
+          "explanation": "Worms make little tunnels that let air and water reach the roots."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why might a garden teach students patience?",
+          "choices": [
+            "Weeds are hard to pull",
+            "Plants take weeks to grow",
+            "Digging is tiring"
+          ],
+          "answer": 1,
+          "explanation": "Shoots only appear after a few weeks, so students must wait."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why might a class give some vegetables to families who need food?",
+          "choices": [
+            "To share extra food and help others",
+            "To get rid of the weeds",
+            "To save the seeds"
+          ],
+          "answer": 0,
+          "explanation": "Sharing ripe vegetables is a kind way to help families who need food."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"weeds\" means:",
+          "choices": [
+            "Ripe vegetables",
+            "Worm tunnels",
+            "Plants that grow where no one wants them"
+          ],
+          "answer": 2,
+          "explanation": "The passage explains that weeds are plants that grow where no one wants them."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"ripe\" means:",
+          "choices": [
+            "Not yet planted",
+            "Ready to be picked and eaten",
+            "Covered in soil"
+          ],
+          "answer": 1,
+          "explanation": "The class picks the vegetables when they are ripe, which means ready to eat."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What do students do right after they dig the soil and mix in compost?",
+          "choices": [
+            "They plant seeds in rows",
+            "They pick the vegetables",
+            "They choose a sunny spot"
+          ],
+          "answer": 0,
+          "explanation": "The text says that then they plant seeds in rows and add water."
+        }
+      ]
+    },
+    {
+      "id": "x-b05",
+      "title": "How a Library Works",
+      "emoji": "📚",
+      "isMystery": false,
+      "text": "A library lends books to anyone with a library card. When you borrow a book, a helper scans the card and the book. The computer remembers that you have it and when it is due, which is the day it must come back. Books are sorted so they are easy to find. Story books are placed in order by the author's last name. Fact books use numbers that group books about the same topic, so all the books about frogs sit together. If a book you want is already checked out, you can place a hold. That means the library saves the next copy for you. Libraries also have quiet rooms, computers, and story time. Librarians are happy to help you find a good book. Best of all, borrowing is free.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of this passage about libraries?",
+          "choices": [
+            "Librarians read stories aloud all day",
+            "Libraries are always very quiet",
+            "How a library lends books and keeps them in order"
+          ],
+          "answer": 2,
+          "explanation": "The passage explains borrowing, sorting, and holds at a library."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How are story books placed on the shelves?",
+          "choices": [
+            "By color",
+            "By the author's last name",
+            "By size"
+          ],
+          "answer": 1,
+          "explanation": "The text says story books are placed in order by the author's last name."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What does placing a hold do?",
+          "choices": [
+            "The library saves the next copy for you",
+            "It makes the book last longer",
+            "It gives you a new card"
+          ],
+          "answer": 0,
+          "explanation": "A hold means the library saves the next copy for you."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why does it help readers that fact books are grouped by topic?",
+          "choices": [
+            "The books are all the same size",
+            "Each book has the same author",
+            "Books about one subject can be found in one place"
+          ],
+          "answer": 2,
+          "explanation": "All the frog books sit together, so you do not have to hunt for them."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why would someone place a hold on a book?",
+          "choices": [
+            "The book is too heavy",
+            "The book they want is already checked out",
+            "They want a free library card"
+          ],
+          "answer": 1,
+          "explanation": "A hold is for when the book you want is already checked out."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"due\" means:",
+          "choices": [
+            "The day the book must come back",
+            "The price of a book",
+            "A quiet room"
+          ],
+          "answer": 0,
+          "explanation": "The text explains that due is the day the book must come back."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"sorted\" means:",
+          "choices": [
+            "Washed",
+            "Lost",
+            "Put in order"
+          ],
+          "answer": 2,
+          "explanation": "Sorted books are put in order so they are easy to find."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happens first when you borrow a book?",
+          "choices": [
+            "The computer remembers the due date",
+            "A helper scans your card and the book",
+            "You place a hold"
+          ],
+          "answer": 1,
+          "explanation": "A helper scans the card and the book, and then the computer remembers the due date."
+        }
+      ]
+    },
+    {
+      "id": "x-b06",
+      "title": "Hana's First Ride",
+      "emoji": "🚲",
+      "isMystery": false,
+      "text": "Little Hana wanted to ride her bike like her big brother Ken. Ken held the back of her seat as she pedaled down the sidewalk. \"Don't let go!\" she cried. \"I won't,\" said Ken. But the bike wobbled and she fell, scraping her knee. Tears filled her eyes. \"I want to quit,\" she said. Ken sat beside her. \"I fell off ten times when I learned,\" he said. \"Falling means you are trying.\" He gave her a bandage with a cartoon dog on it. Hana took a deep breath and climbed back on. This time, Ken ran beside her. Slowly, he let go without telling her. Hana pedaled on and on, past three mailboxes. When she looked back, Ken was far behind, cheering. \"I'm doing it!\" she shouted.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of the story about Hana and her bike?",
+          "choices": [
+            "Hana learns to ride a bike with Ken's help",
+            "Ken gets a new bike",
+            "Hana loses her bandage"
+          ],
+          "answer": 0,
+          "explanation": "Ken encourages Hana, and she keeps trying until she rides on her own."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What part of her body did Hana scrape when she fell?",
+          "choices": [
+            "Her elbow",
+            "Her hand",
+            "Her knee"
+          ],
+          "answer": 2,
+          "explanation": "The story says the bike wobbled and she fell, scraping her knee."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How many times did Ken say he fell off when he learned?",
+          "choices": [
+            "Two times",
+            "Ten times",
+            "Twenty times"
+          ],
+          "answer": 1,
+          "explanation": "Ken told Hana, \"I fell off ten times when I learned.\""
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Ken let go of the bike without telling Hana?",
+          "choices": [
+            "He was tired of running",
+            "He wanted to go home",
+            "He thought she was ready and might be scared if she knew"
+          ],
+          "answer": 2,
+          "explanation": "Hana had begged him not to let go, so he did it quietly when she was ready."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How does Ken most likely feel at the end of the story?",
+          "choices": [
+            "Proud of Hana",
+            "Upset with Hana",
+            "Worried about his bike"
+          ],
+          "answer": 0,
+          "explanation": "Ken is cheering for Hana, which shows he is proud of her."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"quit\" means:",
+          "choices": [
+            "Start again",
+            "Stop trying",
+            "Ride fast"
+          ],
+          "answer": 1,
+          "explanation": "Hana was hurt and upset, so she wanted to stop trying."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"scraping\" means:",
+          "choices": [
+            "Washing",
+            "Waving",
+            "Hurting skin by rubbing it on something rough"
+          ],
+          "answer": 2,
+          "explanation": "When Hana fell, her knee rubbed on the rough ground and got hurt."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happened just before Hana pedaled past three mailboxes?",
+          "choices": [
+            "Ken let go without telling her",
+            "Ken gave her a bandage",
+            "Hana fell off her bike"
+          ],
+          "answer": 0,
+          "explanation": "Ken slowly let go, and then Hana pedaled on and on past the mailboxes."
+        }
+      ]
+    },
+    {
+      "id": "x-b07",
+      "title": "The Surprise Next Door",
+      "emoji": "🎂",
+      "isMystery": true,
+      "text": "Nora noticed odd things on Saturday morning. Mrs. Lee carried bags of flour and sugar into Mr. Park's house next door, using a spare key. Then Mr. Kim arrived with a long box and a bunch of balloons hidden behind his back. Nora saw a card on the porch. It said \"75\" in big gold numbers. Mr. Park's car was gone because he had driven to his weekly chess game. \"Why is everyone so busy?\" Nora wondered. Then she smiled. She remembered that Mr. Park's birthday was this week. At four o'clock, Mr. Park walked in. All the neighbors jumped out and shouted, \"Surprise!\" The long box held a banner. On the table sat a huge cake. Mr. Park smiled so wide that his eyes sparkled.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of the mystery next door?",
+          "choices": [
+            "A chess game that Mr. Park wins",
+            "Neighbors secretly plan a birthday surprise for Mr. Park",
+            "Nora gets lost in her neighborhood"
+          ],
+          "answer": 1,
+          "explanation": "The neighbors set up a party while Mr. Park was away, and Nora figures out why."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was Mrs. Lee carrying into Mr. Park's house?",
+          "choices": [
+            "Balloons and a banner",
+            "Chess pieces",
+            "Bags of flour and sugar"
+          ],
+          "answer": 2,
+          "explanation": "The story says Mrs. Lee carried bags of flour and sugar into the house."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where was Mr. Park during the day?",
+          "choices": [
+            "At his weekly chess game",
+            "At the library",
+            "At Nora's house"
+          ],
+          "answer": 0,
+          "explanation": "His car was gone because he had driven to his weekly chess game."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why were the flour and sugar a clue about the surprise?",
+          "choices": [
+            "Someone planned to paint a fence",
+            "Someone planned to bake a cake",
+            "Someone was cleaning the kitchen"
+          ],
+          "answer": 1,
+          "explanation": "Flour and sugar are used for baking, and a huge cake sat on the table at the end."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why was it helpful that Mr. Park's car was gone?",
+          "choices": [
+            "The street was quiet",
+            "Nora could ride her bike",
+            "The neighbors could set up without him seeing"
+          ],
+          "answer": 2,
+          "explanation": "With Mr. Park away, the neighbors had time to prepare the party in secret."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"odd\" means:",
+          "choices": [
+            "Strange",
+            "Pretty",
+            "Loud"
+          ],
+          "answer": 0,
+          "explanation": "Nora saw unusual things happening, so she thought they were strange."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"sparkled\" means:",
+          "choices": [
+            "Closed tightly",
+            "Shone brightly",
+            "Turned dark"
+          ],
+          "answer": 1,
+          "explanation": "Mr. Park was so happy that his eyes shone brightly."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "Who arrived after Mrs. Lee carried in the bags?",
+          "choices": [
+            "Mr. Park",
+            "Nora's mother",
+            "Mr. Kim with balloons"
+          ],
+          "answer": 2,
+          "explanation": "The text says that then Mr. Kim arrived with a long box and balloons."
+        }
+      ]
+    },
+    {
+      "id": "x-b08",
+      "title": "How to Run a Lemonade Stand",
+      "emoji": "🍋",
+      "isMystery": false,
+      "text": "A lemonade stand is a fun way to learn about earning money. First, ask a grown-up for permission and pick a shady spot with many people walking by. Next, make the lemonade. Squeeze fresh lemons, add sugar, and stir with cold water. Then make a bright sign with a clear price, so customers know how much a cup costs. Count your cups and ice so you do not run out. When people stop, smile and say hello. Polite sellers often get more customers. At the end of the day, count the money. Some must pay back what you spent on lemons and sugar. The rest is your profit, which is the money you keep. Some kids give part of their profit to help others.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of this passage about lemonade stands?",
+          "choices": [
+            "Lemons grow on tall trees",
+            "Why lemonade tastes sweet",
+            "The steps for running a lemonade stand"
+          ],
+          "answer": 2,
+          "explanation": "The passage lists steps from asking permission to counting the money."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What do you add to the squeezed lemons?",
+          "choices": [
+            "Hot tea",
+            "Sugar and cold water",
+            "Milk and ice cream"
+          ],
+          "answer": 1,
+          "explanation": "The text says to add sugar and stir with cold water."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Why should a sign show a clear price?",
+          "choices": [
+            "So customers know how much a cup costs",
+            "So the stand looks taller",
+            "So the lemons stay fresh"
+          ],
+          "answer": 0,
+          "explanation": "A clear price lets customers know how much a cup costs."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why is it smart to pick a spot where many people walk by?",
+          "choices": [
+            "Walkers are very quiet",
+            "More people will see the stand and may buy a cup",
+            "The lemons grow there"
+          ],
+          "answer": 1,
+          "explanation": "The more people who pass by, the more chances you have to sell lemonade."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why do you pay back the cost of lemons and sugar before counting profit?",
+          "choices": [
+            "Lemons are free",
+            "Sugar is sold at the stand",
+            "Those things cost money to buy"
+          ],
+          "answer": 2,
+          "explanation": "You spent money on supplies, so that money is not part of what you keep."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"profit\" means:",
+          "choices": [
+            "Money you keep after paying costs",
+            "A kind of lemon",
+            "A cold drink"
+          ],
+          "answer": 0,
+          "explanation": "The text says profit is the money you keep."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"permission\" means:",
+          "choices": [
+            "A sign with a price",
+            "A yes from someone to do something",
+            "A cup of ice"
+          ],
+          "answer": 1,
+          "explanation": "Asking a grown-up for permission means getting an okay to start your stand."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What step comes right after making the lemonade?",
+          "choices": [
+            "Count the money",
+            "Ask a grown-up",
+            "Make a bright sign with a price"
+          ],
+          "answer": 2,
+          "explanation": "The text says that then you make a bright sign with a clear price."
+        }
+      ]
+    },
+    {
+      "id": "x-b09",
+      "title": "A Promise Made Right",
+      "emoji": "🤝",
+      "isMystery": false,
+      "text": "Maya promised her best friend Jo that she would come to her soccer game on Saturday. But on Saturday, Maya's cousins visited, and she forgot all about it. At noon the phone rang. \"You didn't come,\" said Jo quietly. Maya's stomach sank. \"I'm so sorry,\" she said. \"I forgot. That was wrong.\" Jo did not answer for a moment. \"It's okay, but I was sad,\" Jo said at last. Maya thought hard. The next day she made a big sign that said \"Jo, Our Star Player!\" and hung it on Jo's door. She also asked Jo to practice kicks with her and her cousins. Jo laughed and kicked the ball high. \"Next time, I'll write it on my hand so I remember,\" said Maya. \"Deal,\" said Jo.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of the story about Maya and Jo?",
+          "choices": [
+            "Maya wins a soccer game",
+            "Maya hurts Jo by forgetting a promise and then makes it right",
+            "Jo moves to a new town"
+          ],
+          "answer": 1,
+          "explanation": "Maya forgets the game, says sorry, and then does kind things to fix it."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Why did Maya forget to go to the game?",
+          "choices": [
+            "Her cousins came to visit",
+            "She was sick in bed",
+            "She lost the game schedule"
+          ],
+          "answer": 0,
+          "explanation": "The story says Maya's cousins visited and she forgot all about the game."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did the sign Maya made say?",
+          "choices": [
+            "Sorry, Jo",
+            "Happy Birthday, Jo",
+            "Jo, Our Star Player!"
+          ],
+          "answer": 2,
+          "explanation": "Maya's big sign said, \"Jo, Our Star Player!\""
+        },
+        {
+          "skill": "inference",
+          "prompt": "How did Maya feel when Jo called?",
+          "choices": [
+            "Excited",
+            "Sorry and upset with herself",
+            "Sleepy"
+          ],
+          "answer": 1,
+          "explanation": "Her stomach sank and she quickly said sorry, so she felt bad about forgetting."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Jo laugh and kick the ball high?",
+          "choices": [
+            "She felt better and had forgiven Maya",
+            "She was still angry",
+            "She forgot about the game too"
+          ],
+          "answer": 0,
+          "explanation": "Maya's sign and practice made Jo happy again, so she forgave her friend."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"promised\" means:",
+          "choices": [
+            "Hoped she might",
+            "Was afraid",
+            "Said she would surely do it"
+          ],
+          "answer": 2,
+          "explanation": "To promise is to say you will surely do something, like going to the game."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"quietly\" means:",
+          "choices": [
+            "In a loud voice",
+            "In a soft voice",
+            "In a funny voice"
+          ],
+          "answer": 1,
+          "explanation": "Jo was sad, so she spoke in a soft voice."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Maya do on the day after the game?",
+          "choices": [
+            "Went to another soccer game",
+            "Called Jo to say goodbye",
+            "Made a sign and hung it on Jo's door"
+          ],
+          "answer": 2,
+          "explanation": "The text says that the next day she made a big sign and hung it on Jo's door."
+        }
+      ]
+    },
+    {
+      "id": "x-b10",
+      "title": "Good Sports",
+      "emoji": "⚽",
+      "isMystery": false,
+      "text": "The Green Frogs soccer team had practiced all week. But in the final game, the Blue Hawks scored three goals, and the Frogs scored only one. When the whistle blew, some Frogs hung their heads. Coach Diaz knelt down. \"I am proud of how you played,\" she said. \"You passed well and never gave up.\" Then she pointed across the field. The Hawks were lining up. Sam, the Frogs' goalie, took a deep breath. He walked over and shook the hands of the Hawks, one by one. \"Good game,\" he said. The rest of the Frogs followed. One Hawk smiled. \"You stopped five shots! Great save!\" Sam grinned. On the bus home, the Frogs sang loudly. They had lost, but they felt like winners. \"Next time,\" said Sam, \"we'll practice our shots.\"",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the best summary of the story about the Green Frogs?",
+          "choices": [
+            "The Frogs lose but still show good sportsmanship",
+            "The Hawks never practiced",
+            "Sam wants to join a new team"
+          ],
+          "answer": 0,
+          "explanation": "The Frogs lose the game but are kind, shake hands, and keep a happy attitude."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How many goals did the Green Frogs score?",
+          "choices": [
+            "Zero",
+            "One",
+            "Three"
+          ],
+          "answer": 1,
+          "explanation": "The text says the Frogs scored only one goal."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Who stopped five shots in the game?",
+          "choices": [
+            "Coach Diaz",
+            "One of the Hawks",
+            "Sam"
+          ],
+          "answer": 2,
+          "explanation": "A Hawk told Sam, \"You stopped five shots! Great save!\""
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the Frogs feel like winners even though they lost?",
+          "choices": [
+            "They played hard and were kind",
+            "They scored the most goals",
+            "They were given a trophy"
+          ],
+          "answer": 0,
+          "explanation": "They had passed well, never given up, and treated the other team kindly."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What did shaking hands with the Hawks show?",
+          "choices": [
+            "The Frogs were angry",
+            "Respect for the other team",
+            "The Frogs were in a hurry"
+          ],
+          "answer": 1,
+          "explanation": "Saying \"Good game\" and shaking hands shows respect for the other team."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"knelt\" means:",
+          "choices": [
+            "Jumped up high",
+            "Ran away",
+            "Bent down on her knees"
+          ],
+          "answer": 2,
+          "explanation": "Coach Diaz got down low on her knees to talk with the players."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"proud\" means:",
+          "choices": [
+            "Pleased about something done well",
+            "Afraid of something",
+            "Bored with something"
+          ],
+          "answer": 0,
+          "explanation": "The coach was pleased with how well and how hard the Frogs played."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Sam do right after he took a deep breath?",
+          "choices": [
+            "Sang on the bus",
+            "Shook hands with the Hawks",
+            "Talked with the referee"
+          ],
+          "answer": 1,
+          "explanation": "After taking a deep breath, Sam walked over and shook the Hawks' hands."
+        }
+      ]
+    },
+    {
+      "id": "x-c01",
+      "title": "Why the Moon Changes Shape",
+      "emoji": "🌙",
+      "isMystery": false,
+      "text": "Have you ever noticed that the moon does not always look the same? One night it is a thin curve. A week later it is a big, bright circle. The moon does not really change shape. It is always a round ball of rock. The moon makes no light of its own. It shines because the sun lights up one half of it, like a flashlight shining on a ball. As the moon travels around Earth, we see different parts of the lit half. This trip takes about one month. When we see all of the lit side, we call it a full moon. When we see only a sliver, it is a crescent. After the full moon, the lit part seems to shrink each night until the moon is dark. Then the cycle begins again.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this passage mostly about?",
+          "choices": [
+            "Why the moon seems to change shape",
+            "How astronauts walk on the moon",
+            "Why the sun is so hot"
+          ],
+          "answer": 0,
+          "explanation": "The whole passage explains how the moon looks different as it travels around Earth."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What is the moon really shaped like?",
+          "choices": [
+            "A thin curve",
+            "A round ball of rock",
+            "A flat plate"
+          ],
+          "answer": 1,
+          "explanation": "The text says the moon is always a round ball of rock."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What lights up the moon so we can see it shine?",
+          "choices": [
+            "The moon's own glow",
+            "The lights of cities on Earth",
+            "The sun"
+          ],
+          "answer": 2,
+          "explanation": "The text says the sun lights up one half of the moon."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"sliver\" means:",
+          "choices": [
+            "A very thin piece",
+            "A big cloud",
+            "A bright star"
+          ],
+          "answer": 0,
+          "explanation": "A sliver of the moon is just a thin, small part, which makes a crescent."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"cycle\" means:",
+          "choices": [
+            "A bike with two wheels",
+            "Steps that repeat again and again",
+            "A very long night"
+          ],
+          "answer": 1,
+          "explanation": "The moon's shapes begin again after the dark moon, so the cycle repeats."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What would happen if the sun stopped shining on the moon?",
+          "choices": [
+            "The moon would look brighter",
+            "The moon would grow bigger",
+            "We could not see the moon shine"
+          ],
+          "answer": 2,
+          "explanation": "The moon makes no light of its own, so it needs the sun to shine."
+        },
+        {
+          "skill": "inference",
+          "prompt": "A crescent moon tells us that we are seeing:",
+          "choices": [
+            "Only a small part of the lit side",
+            "All of the lit side",
+            "A moon that makes its own light"
+          ],
+          "answer": 0,
+          "explanation": "A crescent is the thin sliver of the lit half that we can see."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happens right after the full moon?",
+          "choices": [
+            "The moon turns into a star",
+            "The lit part seems to shrink each night",
+            "The moon starts to make light"
+          ],
+          "answer": 1,
+          "explanation": "The text says that after the full moon the lit part shrinks each night."
+        }
+      ]
+    },
+    {
+      "id": "x-c02",
+      "title": "How a Rainbow Forms",
+      "emoji": "🌈",
+      "isMystery": false,
+      "text": "A rainbow needs two things: sunshine and water drops. After a rain shower, tiny drops of water still float in the air. When the sun shines through them, something magical happens. Sunlight looks white, but it is really many colors mixed together. Each raindrop bends the light and splits it into red, orange, yellow, green, blue, and purple. The colors spread out and make a big, glowing arch in the sky. To see a rainbow, you must stand with the sun behind you and the rain in front of you. Look for red on the outside edge of the arch and purple on the inside. Next time the sun comes out after a storm, turn around and look. A rainbow might be waiting.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of this passage?",
+          "choices": [
+            "How a plane flies through clouds",
+            "How sunlight and water drops make a rainbow",
+            "Why storms are loud"
+          ],
+          "answer": 1,
+          "explanation": "The passage explains how sunlight and raindrops work together to make a rainbow."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What two things are needed to make a rainbow?",
+          "choices": [
+            "Wind and snow",
+            "Clouds and thunder",
+            "Sunshine and water drops"
+          ],
+          "answer": 2,
+          "explanation": "The first sentence says a rainbow needs sunshine and water drops."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Which color is on the outside edge of the rainbow arch?",
+          "choices": [
+            "Red",
+            "Purple",
+            "Green"
+          ],
+          "answer": 0,
+          "explanation": "The text says to look for red on the outside edge and purple on the inside."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"arch\" means:",
+          "choices": [
+            "A flat road",
+            "A curved shape like a bridge",
+            "A tiny drop"
+          ],
+          "answer": 1,
+          "explanation": "A rainbow stretches across the sky in a big curve, which is an arch."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"glowing\" means:",
+          "choices": [
+            "Very cold",
+            "Very noisy",
+            "Shining softly"
+          ],
+          "answer": 2,
+          "explanation": "A glowing arch is one that shines with light across the sky."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why would you probably not see a rainbow on a dry day with no sun?",
+          "choices": [
+            "There is no sun shining through water drops",
+            "Rainbows only appear at night",
+            "The colors are too heavy to float"
+          ],
+          "answer": 0,
+          "explanation": "A rainbow needs both sunlight and water drops, and this day has neither."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What does the text tell us about white sunlight?",
+          "choices": [
+            "It is only one plain color",
+            "It is many colors mixed together",
+            "It is made by raindrops"
+          ],
+          "answer": 1,
+          "explanation": "The text says sunlight looks white but is really many colors mixed together."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happens right after sunlight goes into a raindrop?",
+          "choices": [
+            "The rain begins to fall",
+            "The sun goes behind a cloud",
+            "The drop bends the light and splits it into colors"
+          ],
+          "answer": 2,
+          "explanation": "Each raindrop bends the light and splits it into the colors we see."
+        }
+      ]
+    },
+    {
+      "id": "x-c03",
+      "title": "Where Did the Puddle Go?",
+      "emoji": "💧",
+      "isMystery": false,
+      "text": "After a rainstorm, Mia found a big puddle by the school gate. By afternoon, it was smaller. By the next day, it was gone! Where did the water go? The warm sun heated the puddle. The water turned into an invisible gas called water vapor and floated up into the air. This is called evaporation. High in the sky, the air is cold. The vapor cools and turns back into tiny drops of water. Many drops gather together to make clouds. When the drops grow heavy, they fall as rain. Some rain lands in puddles again. The same water has been traveling around our planet for millions of years. A puddle is only one stop on its long trip.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the big idea of this passage?",
+          "choices": [
+            "Why puddles are always muddy",
+            "How birds find water to drink",
+            "How a puddle's water goes up to the sky and comes back down"
+          ],
+          "answer": 2,
+          "explanation": "The passage follows the water from the puddle to the sky and back as rain."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What warms the puddle so its water can rise?",
+          "choices": [
+            "The sun",
+            "The wind",
+            "The ground"
+          ],
+          "answer": 0,
+          "explanation": "The text says the warm sun heated the puddle."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What is water vapor?",
+          "choices": [
+            "Thick brown mud",
+            "An invisible gas",
+            "A kind of ice"
+          ],
+          "answer": 1,
+          "explanation": "The text calls water vapor an invisible gas."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"invisible\" means:",
+          "choices": [
+            "Too heavy to lift",
+            "Very noisy",
+            "Not able to be seen"
+          ],
+          "answer": 2,
+          "explanation": "Water vapor floats in the air without being seen, so it is invisible."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"gather\" means:",
+          "choices": [
+            "Come together",
+            "Fall apart",
+            "Run away"
+          ],
+          "answer": 0,
+          "explanation": "Many drops come together to make a cloud."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why does the vapor turn back into drops high in the sky?",
+          "choices": [
+            "The sky is full of dust",
+            "The air there is cold",
+            "The ground pulls it down"
+          ],
+          "answer": 1,
+          "explanation": "The text says the air is cold high up, so the vapor cools into drops."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What does the last part of the passage suggest about the water in a puddle?",
+          "choices": [
+            "It was made brand new this morning",
+            "It will never move again",
+            "It has traveled around Earth many times"
+          ],
+          "answer": 2,
+          "explanation": "The same water has been traveling around our planet for millions of years."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happens after the water turns into vapor and rises high up?",
+          "choices": [
+            "It cools and turns into tiny drops",
+            "It falls as rain right away",
+            "It sinks into the ground"
+          ],
+          "answer": 0,
+          "explanation": "High in the sky the vapor cools and turns back into tiny drops."
+        }
+      ]
+    },
+    {
+      "id": "x-c04",
+      "title": "How a Plant Drinks",
+      "emoji": "🌱",
+      "isMystery": false,
+      "text": "A plant cannot walk to a stream for a drink, so it has a clever way to get water. Its roots spread under the ground like tiny straws. Thin hairs on the roots soak up water from the soil. Then the water climbs up the stem through thin tubes, like a drink moving up a straw. The water travels all the way to the leaves. There, the plant uses the water, sunlight, and air to make its own food. Some water escapes through tiny holes in the leaves and floats away as vapor. This pulls more water up from the roots. A big tree can lift many buckets of water in one day. Try this: put a white flower in colored water. In a day, the petals will show the color the stem carried upward.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "Which sentence tells the main idea of the passage?",
+          "choices": [
+            "Plants take in water through their roots and send it up to the leaves.",
+            "Flowers get their color from the sun.",
+            "Trees lose their leaves in the fall."
+          ],
+          "answer": 0,
+          "explanation": "The passage is about how water moves from the roots up to the leaves."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What part of a plant soaks up water from the soil?",
+          "choices": [
+            "The petals",
+            "Thin hairs on the roots",
+            "The tiny holes in the leaves"
+          ],
+          "answer": 1,
+          "explanation": "The text says thin hairs on the roots soak up water from the soil."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What does the plant use to make its own food?",
+          "choices": [
+            "Soil, rocks, and wind",
+            "Rain and snow only",
+            "Water, sunlight, and air"
+          ],
+          "answer": 2,
+          "explanation": "In the leaves, the plant uses water, sunlight, and air to make food."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"clever\" means:",
+          "choices": [
+            "Smart and skillful",
+            "Slow and heavy",
+            "Loud and scary"
+          ],
+          "answer": 0,
+          "explanation": "A clever way to get water is a smart way, since the plant cannot walk to a stream."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"soak\" means:",
+          "choices": [
+            "Throw away",
+            "Take in slowly",
+            "Freeze"
+          ],
+          "answer": 1,
+          "explanation": "The root hairs take in water from the soil, the way a sponge soaks up water."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why would the petals of a white flower change color in colored water?",
+          "choices": [
+            "The petals drink the sun",
+            "The flower is sad",
+            "The stem carries the colored water up to them"
+          ],
+          "answer": 2,
+          "explanation": "The text says the stem carries the color upward to the petals."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What would most likely happen to a plant whose roots get no water?",
+          "choices": [
+            "It would droop and wilt",
+            "It would grow faster",
+            "It would turn into a tree"
+          ],
+          "answer": 0,
+          "explanation": "Plants need the water that roots bring up, so without it they would droop."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "Which shows the path water takes inside a plant?",
+          "choices": [
+            "Leaves, then stem, then roots",
+            "Roots, then stem, then leaves",
+            "Stem, then leaves, then roots"
+          ],
+          "answer": 1,
+          "explanation": "Water is soaked up by roots, climbs the stem, and travels to the leaves."
+        }
+      ]
+    },
+    {
+      "id": "x-c05",
+      "title": "Inside a Volcano",
+      "emoji": "🌋",
+      "isMystery": false,
+      "text": "Deep under the ground, rock gets so hot that it melts. This hot, runny rock is called magma. Magma is lighter than the solid rock around it, so it slowly rises, like a bubble in a bottle of juice. It collects in a large space under the volcano called a magma chamber. Gas inside the magma pushes upward. When the pressure gets too strong, the magma squeezes up a long tube and bursts out of an opening called a vent. Once magma leaves the volcano, we call it lava. Lava is bright orange and very hot, but it cools and hardens into new rock. Over many years, layers of cooled lava pile up and build a tall mountain. Scientists watch volcanoes carefully so that people can stay safe.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What does this passage mainly explain?",
+          "choices": [
+            "Why mountains are always covered in snow",
+            "How a volcano works, from magma to lava",
+            "How scientists build tall towers"
+          ],
+          "answer": 1,
+          "explanation": "The passage explains what happens inside a volcano and how it erupts."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What is hot, melted rock under the ground called?",
+          "choices": [
+            "Lava",
+            "Ash",
+            "Magma"
+          ],
+          "answer": 2,
+          "explanation": "The text says hot, runny rock under the ground is called magma."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What do we call magma after it leaves the volcano?",
+          "choices": [
+            "Lava",
+            "A magma chamber",
+            "A vent"
+          ],
+          "answer": 0,
+          "explanation": "The text says that once magma leaves the volcano, we call it lava."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"pressure\" means:",
+          "choices": [
+            "A kind of juice",
+            "A strong push",
+            "A soft blanket"
+          ],
+          "answer": 1,
+          "explanation": "The gas pushes upward, and a strong push is called pressure."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"hardens\" means:",
+          "choices": [
+            "Gets lost",
+            "Gets lighter",
+            "Becomes solid"
+          ],
+          "answer": 2,
+          "explanation": "Lava cools and turns into solid new rock, so it hardens."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why do scientists watch volcanoes carefully?",
+          "choices": [
+            "To help keep people safe",
+            "To make lava cool faster",
+            "To collect pretty rocks"
+          ],
+          "answer": 0,
+          "explanation": "The last sentence says scientists watch volcanoes so that people can stay safe."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How does a volcano mountain get taller over many years?",
+          "choices": [
+            "Wind blows sand onto it",
+            "Layers of cooled lava pile up",
+            "Rain makes it grow"
+          ],
+          "answer": 1,
+          "explanation": "The text says layers of cooled lava pile up and build a tall mountain."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happens right before magma bursts out of the vent?",
+          "choices": [
+            "Lava cools into rock",
+            "The mountain falls down",
+            "The pressure gets too strong"
+          ],
+          "answer": 2,
+          "explanation": "When the pressure gets too strong, the magma bursts out of the vent."
+        }
+      ]
+    },
+    {
+      "id": "x-c06",
+      "title": "Why We Sleep",
+      "emoji": "😴",
+      "isMystery": false,
+      "text": "Every night, your body gets ready for bed. You may feel tired, and your eyes get heavy. But sleep is not a time when your body stops working. While you sleep, your body is busy fixing itself. Your muscles rest and grow. Your brain sorts what you learned during the day and stores it away, so you can remember it tomorrow. Sleep also helps fight germs and keeps your mood happy. Kids your age need about nine or ten hours each night. If you stay up too late, you may feel grumpy and have trouble paying attention at school. To sleep well, try going to bed at the same time each night, keeping your room quiet and dim, and putting screens away an hour before bed. Sweet dreams!",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main point of this passage?",
+          "choices": [
+            "Why dreams can be scary",
+            "How to learn to read faster",
+            "Why sleep matters and how to get enough"
+          ],
+          "answer": 2,
+          "explanation": "The passage tells what sleep does for the body and how to sleep well."
+        },
+        {
+          "skill": "detail",
+          "prompt": "About how many hours of sleep do kids your age need?",
+          "choices": [
+            "Nine or ten hours",
+            "Three or four hours",
+            "Fifteen hours"
+          ],
+          "answer": 0,
+          "explanation": "The text says kids need about nine or ten hours each night."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What does your brain do while you sleep?",
+          "choices": [
+            "It turns off completely",
+            "It sorts and stores what you learned",
+            "It makes you grow taller"
+          ],
+          "answer": 1,
+          "explanation": "The text says your brain sorts what you learned and stores it away."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"dim\" means:",
+          "choices": [
+            "Bright and loud",
+            "Very tiny",
+            "Not very bright"
+          ],
+          "answer": 2,
+          "explanation": "A dim room has only a little light, which helps you fall asleep."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"grumpy\" means:",
+          "choices": [
+            "Cranky",
+            "Cheerful",
+            "Hungry"
+          ],
+          "answer": 0,
+          "explanation": "Staying up too late can make you feel cranky instead of happy."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why might a tired student have trouble at school?",
+          "choices": [
+            "Schools are very loud",
+            "Too little sleep makes it hard to pay attention",
+            "Tired students are not allowed in"
+          ],
+          "answer": 1,
+          "explanation": "The text says staying up late can cause trouble paying attention."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why does the writer suggest putting screens away before bed?",
+          "choices": [
+            "Screens take up too much room",
+            "Screens are heavy",
+            "It helps your body get ready to sleep well"
+          ],
+          "answer": 2,
+          "explanation": "The writer lists it as one way to sleep well."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "According to the passage, what should you do about an hour before bed?",
+          "choices": [
+            "Put screens away",
+            "Eat a big meal",
+            "Wake up your brother"
+          ],
+          "answer": 0,
+          "explanation": "The text says to put screens away an hour before bed."
+        }
+      ]
+    },
+    {
+      "id": "x-c07",
+      "title": "Ravi's Magnet Table",
+      "emoji": "🧲",
+      "isMystery": false,
+      "text": "Ravi was nervous about the science fair. His question was simple: which things does a magnet pick up? He gathered a paper clip, a penny, a plastic button, a nail, a rubber band, and a wooden spoon. He held a magnet over each item and wrote down what happened. The paper clip jumped up with a click. The nail did too. The penny did not move. Neither did the button, the rubber band, or the spoon. \"Magnets only like iron and steel,\" Ravi wrote. Then he added a surprise. He set a paper clip on a sheet of paper, held the magnet underneath, and slid it. The clip danced across the page as if by magic. On fair day, children crowded around his table. Ravi forgot to be nervous. He earned a blue ribbon, and a big smile from his little sister.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this story mostly about?",
+          "choices": [
+            "Ravi tests what a magnet picks up for the science fair",
+            "Ravi loses his magnet on the bus",
+            "Ravi's sister wins a race"
+          ],
+          "answer": 0,
+          "explanation": "Most of the story is about Ravi's magnet tests and his project at the fair."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Which two items did the magnet pick up?",
+          "choices": [
+            "The penny and the button",
+            "The paper clip and the nail",
+            "The rubber band and the spoon"
+          ],
+          "answer": 1,
+          "explanation": "The paper clip and the nail jumped up to the magnet."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Ravi write about magnets?",
+          "choices": [
+            "They like everything",
+            "They only like wood",
+            "They only like iron and steel"
+          ],
+          "answer": 2,
+          "explanation": "Ravi wrote that magnets only like iron and steel."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"nervous\" means:",
+          "choices": [
+            "Worried and jumpy",
+            "Very sleepy",
+            "Proud and glad"
+          ],
+          "answer": 0,
+          "explanation": "Ravi felt worried before the fair, then forgot to be nervous once it began."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"crowded\" means:",
+          "choices": [
+            "Walked away from",
+            "Gathered close together",
+            "Forgot about"
+          ],
+          "answer": 1,
+          "explanation": "Children gathered close around Ravi's table to watch."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the paper clip seem to dance across the page?",
+          "choices": [
+            "The paper was alive",
+            "Ravi blew on it",
+            "The magnet under the paper pulled it along"
+          ],
+          "answer": 2,
+          "explanation": "Ravi slid the magnet underneath, and it pulled the steel clip."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Ravi forget to be nervous at the fair?",
+          "choices": [
+            "He was busy sharing his project with interested children",
+            "He lost his notes",
+            "He fell asleep"
+          ],
+          "answer": 0,
+          "explanation": "Children crowded around his table, so he was busy showing his work."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "Which happened first in the story?",
+          "choices": [
+            "He earned a blue ribbon",
+            "He tested the items with a magnet",
+            "Children crowded around his table"
+          ],
+          "answer": 1,
+          "explanation": "Ravi tested the items before fair day, when he won the ribbon."
+        }
+      ]
+    },
+    {
+      "id": "x-c08",
+      "title": "Who Ate the Ice?",
+      "emoji": "🧊",
+      "isMystery": true,
+      "text": "Nora set a bowl of ice cubes on the porch table for her lemonade stand. It was a hot, sunny morning. She went inside to find cups. When she came back, the bowl was full of water. The ice was gone! \"Someone ate my ice!\" she cried. Biscuit the dog lay nearby. Was it him? But Biscuit was snoring in the cool shade by the steps, and his mouth was dry. Her brother Theo had been inside helping with the cups the whole time. Nora touched the bowl. It was warm. She looked at the table. When she set it down, a tree's shadow had covered it. Now bright sun shone on it, because the shadow had slid away. Nora laughed. \"Nobody ate the ice. The sun did!\" She ran back for more ice, this time in the shade.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the main idea of this mystery?",
+          "choices": [
+            "Nora's dog learns a new trick",
+            "Nora figures out the sun melted her ice",
+            "Nora's brother sells lemonade"
+          ],
+          "answer": 1,
+          "explanation": "Nora uses clues to find out that the sun melted the ice."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where was Biscuit when the ice disappeared?",
+          "choices": [
+            "In the kitchen",
+            "Under the table",
+            "Snoring in the cool shade"
+          ],
+          "answer": 2,
+          "explanation": "The text says Biscuit was snoring in the cool shade by the steps."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where was Theo while Nora was gone?",
+          "choices": [
+            "Inside helping with the cups",
+            "On the porch",
+            "Out in the yard"
+          ],
+          "answer": 0,
+          "explanation": "Theo had been inside helping with the cups the whole time."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"shade\" means:",
+          "choices": [
+            "A bright light",
+            "A cool place out of the sun",
+            "A glass of lemonade"
+          ],
+          "answer": 1,
+          "explanation": "Biscuit was resting where the sun could not reach him, in the shade."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"slid\" means:",
+          "choices": [
+            "Grew bigger",
+            "Fell down hard",
+            "Moved smoothly"
+          ],
+          "answer": 2,
+          "explanation": "The shadow moved smoothly away from the table, letting the sun shine on it."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Which clue shows that Biscuit did not eat the ice?",
+          "choices": [
+            "He was snoring in the shade with a dry mouth",
+            "He was barking loudly",
+            "He had wet paws"
+          ],
+          "answer": 0,
+          "explanation": "A dog sleeping with a dry mouth could not have been eating ice."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the ice melt?",
+          "choices": [
+            "The bowl stayed in the shade",
+            "Bright sun shone on the bowl after the shadow moved",
+            "Someone poured hot water in it"
+          ],
+          "answer": 1,
+          "explanation": "The tree's shadow slid away, so the hot sun shone on the bowl."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "Which happened last in the story?",
+          "choices": [
+            "She went to find cups",
+            "She touched the warm bowl",
+            "She ran back for more ice to keep in the shade"
+          ],
+          "answer": 2,
+          "explanation": "At the end, Nora ran back for more ice and planned to keep it in the shade."
+        }
+      ]
+    },
+    {
+      "id": "x-c09",
+      "title": "The Leaning Bean Plant",
+      "emoji": "🪴",
+      "isMystery": true,
+      "text": "Omar grew a bean plant in a cup on his bedroom shelf. For two weeks it stood straight and tall. Then one morning it was leaning to the left! \"Did my cat knock it?\" he wondered. But Mimi the cat was not allowed in his room, and the cup had not moved. \"Did I forget to water it?\" The soil was damp, and the leaves were green and healthy. Omar sat on his bed and looked around. The shelf was beside the window, and sunlight poured in from the left. Then he remembered that last week his mother moved the lamp away and opened the curtain on that side. Omar turned the cup around. A few days later, the plant was leaning toward the window again. \"Mystery solved,\" Omar grinned. \"Plants lean toward the light!\"",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is the big idea of this story?",
+          "choices": [
+            "Omar's cat knocks over his plant",
+            "Omar forgets to water his plant",
+            "Omar finds out why his plant leans toward the window"
+          ],
+          "answer": 2,
+          "explanation": "Omar studies clues and learns that the plant leans toward the light."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Which way did the sunlight come into Omar's room?",
+          "choices": [
+            "From the left",
+            "From the right",
+            "From above"
+          ],
+          "answer": 0,
+          "explanation": "The text says sunlight poured in from the left."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Omar's mother change last week?",
+          "choices": [
+            "She bought a new bean plant",
+            "She moved the lamp and opened the curtain",
+            "She let the cat into the room"
+          ],
+          "answer": 1,
+          "explanation": "She moved the lamp and opened the curtain, so more sun came in."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"damp\" means:",
+          "choices": [
+            "Very dry",
+            "Burned",
+            "Slightly wet"
+          ],
+          "answer": 2,
+          "explanation": "Damp soil has a little water in it, so the plant was not thirsty."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"healthy\" means:",
+          "choices": [
+            "Strong and well",
+            "Weak and sick",
+            "Tiny and new"
+          ],
+          "answer": 0,
+          "explanation": "Green leaves show that the plant was strong and well."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Which clue shows the plant was NOT leaning because of thirst?",
+          "choices": [
+            "The cup was on a shelf",
+            "The soil was damp and the leaves were green",
+            "Omar sat on his bed"
+          ],
+          "answer": 1,
+          "explanation": "Damp soil and green leaves mean the plant had enough water."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the plant lean toward the window?",
+          "choices": [
+            "It was thirsty",
+            "It was scared of the cat",
+            "It was reaching for the sunlight"
+          ],
+          "answer": 2,
+          "explanation": "Omar says plants lean toward the light, and the sun came in from that side."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Omar do right after he remembered what his mother changed?",
+          "choices": [
+            "He turned the cup around",
+            "He moved the plant to the cat's room",
+            "He cut off the leaves"
+          ],
+          "answer": 0,
+          "explanation": "After remembering the curtain and lamp, Omar turned the cup around to test his idea."
+        }
+      ]
+    },
+    {
+      "id": "x-d01",
+      "title": "The Treasure Map Trip",
+      "emoji": "🗺️",
+      "isMystery": true,
+      "text": "Ms. Rivera's class went on a field trip to Pine Park. She gave each team a map with three clues. Clue one said, \"Begin at the tree with a heart carved in its bark.\" Mia's team found it quickly. Clue two said, \"Walk toward the place where water sings.\" Leo listened and heard a splashing sound. It was the stone fountain! Clue three said, \"The treasure waits under a seat, but not a seat for swings.\" Mia looked at the swings and shook her head. \"Not there,\" she said. Then she saw a wooden bench beside the fountain. Under it was a small blue box. Inside were shiny stickers and a note that said, \"Good thinking, explorers!\" The team cheered and shared the stickers with everyone.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this story mostly about?",
+          "choices": [
+            "A class takes a trip to the zoo",
+            "A team follows map clues to find a treasure",
+            "A girl loses her map in the park"
+          ],
+          "answer": 1,
+          "explanation": "The team reads three clues and uses them to find the blue box."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was carved into the first tree?",
+          "choices": [
+            "A heart",
+            "A star",
+            "A swing"
+          ],
+          "answer": 0,
+          "explanation": "Clue one said to begin at the tree with a heart carved in its bark."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was inside the small blue box?",
+          "choices": [
+            "Pencils and a ruler",
+            "Gold coins",
+            "Shiny stickers and a note"
+          ],
+          "answer": 2,
+          "explanation": "The story says inside were shiny stickers and a note."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Where was the treasure hidden?",
+          "choices": [
+            "Under a swing seat",
+            "Under the bench beside the fountain",
+            "Inside the carved tree"
+          ],
+          "answer": 1,
+          "explanation": "The third clue ruled out swings, and the blue box was under the bench by the fountain."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Mia shake her head when she looked at the swings?",
+          "choices": [
+            "She was afraid of heights",
+            "She did not want to play",
+            "The clue said it was not a seat for swings"
+          ],
+          "answer": 2,
+          "explanation": "Clue three said the treasure was under a seat, but not a seat for swings."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"carved\" means:",
+          "choices": [
+            "Cut into a surface",
+            "Painted on top",
+            "Hidden behind"
+          ],
+          "answer": 0,
+          "explanation": "A heart carved in bark was cut into the tree."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"cheered\" means:",
+          "choices": [
+            "Cried quietly",
+            "Walked away",
+            "Shouted happily"
+          ],
+          "answer": 2,
+          "explanation": "The team was glad to find the treasure, so they shouted happily."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did the team do right after finding the tree with the heart?",
+          "choices": [
+            "They opened the blue box",
+            "They looked for the place where water sings",
+            "They shared the stickers"
+          ],
+          "answer": 1,
+          "explanation": "Clue two came next and told them to walk toward the singing water."
+        }
+      ]
+    },
+    {
+      "id": "x-d02",
+      "title": "Ember the Brave Dragon",
+      "emoji": "🐉",
+      "isMystery": false,
+      "text": "Ember was a young dragon who lived in a cave on Blue Hill. He was afraid of fire. Whenever he sneezed, a spark popped out, and he hid under his wing. One cold evening, a girl named Pia knocked on his cave. \"Our bakery oven is cold, and the bread cannot bake,\" she said. Ember trembled. \"I am afraid of fire,\" he whispered. Pia smiled kindly. \"Then let's start small.\" She held out one candle. Ember took a slow breath and blew a tiny flame. It was warm and gentle, not scary. Step by step, he lit the oven. Soon the whole village smelled of fresh bread. Ember felt brave and proud. Now he visits the bakery every evening to help.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this story mostly about?",
+          "choices": [
+            "A dragon who wins a race",
+            "A girl who bakes bread alone",
+            "A dragon who becomes brave by starting small"
+          ],
+          "answer": 2,
+          "explanation": "Ember beats his fear of fire one small step at a time."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Where did Ember live?",
+          "choices": [
+            "In a bakery",
+            "In a cave on Blue Hill",
+            "In the village"
+          ],
+          "answer": 1,
+          "explanation": "The first sentence says he lived in a cave on Blue Hill."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Why did Pia come to Ember's cave?",
+          "choices": [
+            "The bakery oven was cold",
+            "She wanted to see him sneeze",
+            "She lost her candle"
+          ],
+          "answer": 0,
+          "explanation": "Pia said the bakery oven was cold and the bread could not bake."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Ember hide under his wing when he sneezed?",
+          "choices": [
+            "He felt cold",
+            "He wanted to play",
+            "The spark scared him"
+          ],
+          "answer": 2,
+          "explanation": "Ember was afraid of fire, so the spark from his sneeze frightened him."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How did Ember most likely feel at the end?",
+          "choices": [
+            "Proud and brave",
+            "Angry and tired",
+            "Lonely and sad"
+          ],
+          "answer": 0,
+          "explanation": "The story says Ember felt brave and proud, and he keeps helping at the bakery."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"trembled\" means:",
+          "choices": [
+            "Laughed",
+            "Shook",
+            "Jumped away"
+          ],
+          "answer": 1,
+          "explanation": "Ember was scared, so his body shook."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"gentle\" means:",
+          "choices": [
+            "Soft and calm",
+            "Loud and fast",
+            "Very hot"
+          ],
+          "answer": 0,
+          "explanation": "The tiny flame was warm and not scary, so it was soft and calm."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Ember do right after Pia held out a candle?",
+          "choices": [
+            "Lit the whole oven at once",
+            "Took a slow breath and blew a tiny flame",
+            "Went back to hide in his cave"
+          ],
+          "answer": 1,
+          "explanation": "He took a slow breath and blew a tiny flame before he lit the oven."
+        }
+      ]
+    },
+    {
+      "id": "x-d03",
+      "title": "How the First Airplane Flew",
+      "emoji": "✈️",
+      "isMystery": false,
+      "text": "Wilbur and Orville Wright were brothers who fixed and built bicycles in Ohio. They also dreamed of flying. First they studied birds and saw how wings tilt to turn. Then they built gliders and tested them on windy sand hills near Kitty Hawk, North Carolina. They even made a small wind tunnel to try out different wing shapes. Next they built a light engine for a bigger machine called the Flyer. On December 17, 1903, Orville lay on the lower wing and flew for 12 seconds. He went about 120 feet, which is shorter than a football field. That day the brothers flew four times. The longest flight lasted 59 seconds. Their work showed the world that people could fly.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this passage mostly about?",
+          "choices": [
+            "How the Wright brothers built and flew the first airplane",
+            "How birds build their nests",
+            "How to fix a bicycle"
+          ],
+          "answer": 0,
+          "explanation": "The passage tells the steps the brothers took to fly the Flyer."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What work did the brothers do in Ohio?",
+          "choices": [
+            "They sailed boats",
+            "They taught school",
+            "They fixed and built bicycles"
+          ],
+          "answer": 2,
+          "explanation": "The first sentence says they fixed and built bicycles."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How long did the first flight last?",
+          "choices": [
+            "59 seconds",
+            "12 seconds",
+            "120 seconds"
+          ],
+          "answer": 1,
+          "explanation": "Orville flew for 12 seconds on the first flight."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the brothers study birds?",
+          "choices": [
+            "To learn how wings help a flyer turn",
+            "To find food for their shop",
+            "To draw pictures"
+          ],
+          "answer": 0,
+          "explanation": "They saw how bird wings tilt to turn, which helped them with their own wings."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did the brothers test gliders on windy sand hills?",
+          "choices": [
+            "They wanted to build a house there",
+            "Wind helps lift a glider into the air",
+            "They were looking for a bicycle shop"
+          ],
+          "answer": 1,
+          "explanation": "Gliders need moving air to rise, so a windy place was a good choice."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"tilt\" means:",
+          "choices": [
+            "Fall down",
+            "Spin fast",
+            "Lean to one side"
+          ],
+          "answer": 2,
+          "explanation": "Wings that tilt lean to one side to help a bird turn."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"tested\" means:",
+          "choices": [
+            "Painted",
+            "Tried out to see how they worked",
+            "Sold"
+          ],
+          "answer": 1,
+          "explanation": "The brothers tried out their gliders to see how well they flew."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "Which happened last?",
+          "choices": [
+            "The brothers studied birds",
+            "The brothers tested gliders",
+            "Orville flew the Flyer for 12 seconds"
+          ],
+          "answer": 2,
+          "explanation": "The flight on December 17, 1903 came after the birds, gliders and engine."
+        }
+      ]
+    },
+    {
+      "id": "x-d04",
+      "title": "Tet: The Vietnamese New Year",
+      "emoji": "🧧",
+      "isMystery": false,
+      "text": "Tet is the Lunar New Year in Vietnam. It is the biggest holiday of the year, and it usually comes in January or February. Families clean their homes before Tet to sweep away bad luck. They also put out yellow apricot blossoms or pink peach blossoms to welcome spring. Children wear new clothes, often red, because red means good luck. On the first day, they greet their grandparents by saying, \"Chuc mung nam moi,\" which means Happy New Year. Grown-ups give children red envelopes with lucky money inside. Families also eat special foods, such as sticky rice cakes called banh chung. Tet is a time to thank ancestors, forgive others, and spend happy days together.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this passage mostly about?",
+          "choices": [
+            "How to bake rice cakes",
+            "Special ways Vietnamese families celebrate Tet",
+            "Why winter is cold"
+          ],
+          "answer": 1,
+          "explanation": "The passage describes the customs families follow at Tet."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What is inside the red envelopes?",
+          "choices": [
+            "Candy",
+            "A card",
+            "Lucky money"
+          ],
+          "answer": 2,
+          "explanation": "Grown-ups give children red envelopes with lucky money inside."
+        },
+        {
+          "skill": "detail",
+          "prompt": "When does Tet usually come?",
+          "choices": [
+            "In January or February",
+            "In summer",
+            "In October"
+          ],
+          "answer": 0,
+          "explanation": "The second sentence says it usually comes in January or February."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What can you tell about Tet from the passage?",
+          "choices": [
+            "It is a small holiday few people notice",
+            "It happens only in schools",
+            "It is very important to many families in Vietnam"
+          ],
+          "answer": 2,
+          "explanation": "It is called the biggest holiday of the year, so it matters a great deal."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why do families clean their homes before Tet?",
+          "choices": [
+            "To start the new year fresh and without bad luck",
+            "To sell the house",
+            "To hide the food"
+          ],
+          "answer": 0,
+          "explanation": "They clean to sweep away bad luck before the new year begins."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"welcome\" means:",
+          "choices": [
+            "Send away",
+            "Greet with gladness",
+            "Forget"
+          ],
+          "answer": 1,
+          "explanation": "Blossoms are put out to greet spring happily."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"ancestors\" means:",
+          "choices": [
+            "Neighbors who live nearby",
+            "Teachers at school",
+            "Family members who lived long ago"
+          ],
+          "answer": 2,
+          "explanation": "Families thank their relatives from long ago during Tet."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "Which happens first?",
+          "choices": [
+            "Families clean their homes",
+            "Children get lucky money",
+            "Families eat banh chung"
+          ],
+          "answer": 0,
+          "explanation": "Families clean their homes before Tet begins."
+        }
+      ]
+    },
+    {
+      "id": "x-d05",
+      "title": "Zara the Young Inventor",
+      "emoji": "💡",
+      "isMystery": false,
+      "text": "Zara loved to build things from old parts. One dry summer, the plants in her school garden drooped. \"They need water every day,\" said Mr. Lopez, the gardener, \"but the faucet is far away.\" Zara thought hard. She found a big plastic bucket, a long hose, and some empty bottles. First she poked tiny holes in the bottle caps. Then she hung the bottles upside down over the plants and joined them with the hose. Finally, she filled the bucket on a high shelf. Water slowly dripped from each bottle onto the soil. The next morning the leaves looked fresh and green. \"What a clever invention!\" said Mr. Lopez. Zara grinned. \"Every invention starts with a problem,\" she said.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this story mostly about?",
+          "choices": [
+            "Zara wins a science prize",
+            "Zara meets a new gardener",
+            "Zara invents a way to water the school garden"
+          ],
+          "answer": 2,
+          "explanation": "Zara builds a dripping water system to help the dry plants."
+        },
+        {
+          "skill": "detail",
+          "prompt": "Why was the school garden in trouble?",
+          "choices": [
+            "The plants were dry and the faucet was far away",
+            "Too much rain fell",
+            "Birds ate the seeds"
+          ],
+          "answer": 0,
+          "explanation": "It was a dry summer and the faucet was far away from the plants."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Zara use to make her invention?",
+          "choices": [
+            "A ladder and paint",
+            "A bucket, a hose and bottles",
+            "A shovel and a rake"
+          ],
+          "answer": 1,
+          "explanation": "The story says she found a bucket, a hose and empty bottles."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Zara poke tiny holes in the bottle caps?",
+          "choices": [
+            "So water would drip out slowly",
+            "So the bottles would be lighter",
+            "So bugs could get in"
+          ],
+          "answer": 0,
+          "explanation": "Tiny holes let water drip slowly onto the soil."
+        },
+        {
+          "skill": "inference",
+          "prompt": "How did Mr. Lopez feel about the invention?",
+          "choices": [
+            "Worried about it",
+            "Bored by it",
+            "Impressed by it"
+          ],
+          "answer": 2,
+          "explanation": "He called it a clever invention, so he was impressed."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"drooped\" means:",
+          "choices": [
+            "Grew very tall",
+            "Hung down weakly",
+            "Turned purple"
+          ],
+          "answer": 1,
+          "explanation": "Dry plants hang down because they need water."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"clever\" means:",
+          "choices": [
+            "Smart",
+            "Heavy",
+            "Noisy"
+          ],
+          "answer": 0,
+          "explanation": "Mr. Lopez praised Zara's smart idea."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Zara do right before she filled the bucket?",
+          "choices": [
+            "Poked holes in the bottle caps",
+            "Talked to Mr. Lopez",
+            "Hung the bottles over the plants and joined them with the hose"
+          ],
+          "answer": 2,
+          "explanation": "She hung the bottles and joined them with the hose, and finally she filled the bucket."
+        }
+      ]
+    },
+    {
+      "id": "x-d06",
+      "title": "Market Day in Oaxaca",
+      "emoji": "🧺",
+      "isMystery": false,
+      "text": "In Oaxaca, a city in Mexico, people shop at big open-air markets. Sellers set up stalls with fruit, chiles, flowers and woven baskets. Many shoppers bring their own baskets to carry food home. Cooks sell warm tortillas made from corn, and some stalls make hot chocolate stirred with cinnamon. Sellers call out to tell shoppers what is fresh that day. Families often visit the market on weekends, and it is also a place to meet neighbors and chat. Artists sell colorful hand-painted wooden animals called alebrijes. Shoppers and sellers talk about prices, and they usually agree on one that feels fair to both. After shopping, many people stop to eat lunch at a market food stall.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this passage mostly about?",
+          "choices": [
+            "Oaxaca's markets are lively places to shop, eat and meet neighbors",
+            "How to make corn tortillas",
+            "Why Mexico has many cities"
+          ],
+          "answer": 0,
+          "explanation": "The passage describes foods, crafts and chatting at the market."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What are alebrijes?",
+          "choices": [
+            "Sweet breads",
+            "Colorful hand-painted wooden animals",
+            "Baskets for food"
+          ],
+          "answer": 1,
+          "explanation": "Artists sell colorful hand-painted wooden animals called alebrijes."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What do many shoppers bring to the market?",
+          "choices": [
+            "Their own chairs",
+            "Paint",
+            "Their own baskets"
+          ],
+          "answer": 2,
+          "explanation": "Many shoppers bring their own baskets to carry food home."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why do sellers call out to shoppers?",
+          "choices": [
+            "To sing songs",
+            "To tell people what is fresh and for sale",
+            "To say goodbye"
+          ],
+          "answer": 1,
+          "explanation": "Sellers call out to tell shoppers what is fresh that day."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why might families visit the market on weekends?",
+          "choices": [
+            "The market is only for children",
+            "Food is free on weekends",
+            "They have more time to shop and chat"
+          ],
+          "answer": 2,
+          "explanation": "Weekends give families time to shop and meet neighbors."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"stalls\" means:",
+          "choices": [
+            "Small booths where things are sold",
+            "Broken carts",
+            "Rooms in a school"
+          ],
+          "answer": 0,
+          "explanation": "Sellers set up stalls to show their fruit, flowers and baskets."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"fair\" means:",
+          "choices": [
+            "Very cheap",
+            "Very sunny",
+            "Right and kind to both sides"
+          ],
+          "answer": 2,
+          "explanation": "A fair price feels right to both the seller and the shopper."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What do many people do after they finish shopping?",
+          "choices": [
+            "Eat lunch at a food stall",
+            "Make alebrijes",
+            "Plant flowers"
+          ],
+          "answer": 0,
+          "explanation": "The last sentence says many people eat lunch at a market food stall."
+        }
+      ]
+    },
+    {
+      "id": "x-d07",
+      "title": "Captain Page and the Missing Book",
+      "emoji": "🏴‍☠️",
+      "isMystery": true,
+      "text": "Captain Page was a pirate who loved books more than gold. Every night she read her favorite storybook on the ship Blue Whale. One morning the book was gone! \"Who took it?\" she asked her crew. Sam the cook had flour on his hands, but he said he had been baking all night. White flour was spilled across the kitchen floor. Polly the parrot was sleeping with her head tucked under her wing. Captain Page looked around. She saw small white paw prints on the floor, and she heard a soft purr coming from the pantry. Near the warm oven, in a basket, lay Whiskers the ship's cat. Under his tummy was the storybook. \"You wanted a cozy bed,\" Captain Page laughed. She gently lifted the book and gave Whiskers a pat.",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this story mostly about?",
+          "choices": [
+            "Captain Page sails to find gold",
+            "Captain Page solves the mystery of her missing book",
+            "Sam the cook bakes bread"
+          ],
+          "answer": 1,
+          "explanation": "Captain Page uses clues to find out who has her book."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What did Captain Page love more than gold?",
+          "choices": [
+            "Books",
+            "Cats",
+            "Cooking"
+          ],
+          "answer": 0,
+          "explanation": "The first sentence says she loved books more than gold."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What was Polly the parrot doing when the captain looked around?",
+          "choices": [
+            "Reading a book",
+            "Flying away",
+            "Sleeping with her head under her wing"
+          ],
+          "answer": 2,
+          "explanation": "The story says Polly was sleeping with her head tucked under her wing."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Who had the storybook?",
+          "choices": [
+            "Whiskers the cat",
+            "Sam the cook",
+            "Polly the parrot"
+          ],
+          "answer": 0,
+          "explanation": "The paw prints and purring led to Whiskers, who was lying on the book."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why were the paw prints white?",
+          "choices": [
+            "The cat had walked in the snow",
+            "The cat had stepped in spilled flour",
+            "Polly had painted them"
+          ],
+          "answer": 1,
+          "explanation": "Flour was spilled on the kitchen floor, so the cat's paws picked it up."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"crew\" means:",
+          "choices": [
+            "A kind of boat",
+            "Pirate gold",
+            "The people who work on a ship"
+          ],
+          "answer": 2,
+          "explanation": "Captain Page asked the people who work on her ship."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"cozy\" means:",
+          "choices": [
+            "Warm and comfortable",
+            "Cold and wet",
+            "Loud and busy"
+          ],
+          "answer": 0,
+          "explanation": "A basket near a warm oven is a comfortable place to nap."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Captain Page do before she saw the paw prints?",
+          "choices": [
+            "Petted Whiskers",
+            "Asked her crew who took the book",
+            "Lifted the book from the basket"
+          ],
+          "answer": 1,
+          "explanation": "She asked her crew first, then she looked around and found the prints."
+        }
+      ]
+    },
+    {
+      "id": "x-d08",
+      "title": "Bo the Garden Robot",
+      "emoji": "🤖",
+      "isMystery": false,
+      "text": "Bo the robot had never seen a garden. Nina, the girl next door, handed him a watering can. \"Plants need water,\" she said. Bo poured the whole can onto one tiny seedling. Splash! The little plant fell over. \"That was too much,\" Nina said gently. \"Plants like a little at a time.\" Next, Bo pulled up a weed, but he also pulled a carrot top. Nina showed him how to tell them apart by their leaves. Bo studied each leaf closely and saved a picture in his memory. Every day he practiced, and he learned to water slowly and pull only weeds. By summer, Bo's tomatoes grew round and red. He picked one and gave it to Nina. \"Gardening takes patience,\" he beeped. Nina smiled. \"And now you have lots of it.\"",
+      "questions": [
+        {
+          "skill": "main-idea",
+          "prompt": "What is this story mostly about?",
+          "choices": [
+            "Nina builds a robot",
+            "A robot wins a race",
+            "A robot learns to garden with a friend's help"
+          ],
+          "answer": 2,
+          "explanation": "Bo learns step by step, with Nina teaching him how to care for plants."
+        },
+        {
+          "skill": "detail",
+          "prompt": "What happened when Bo poured the whole can onto one seedling?",
+          "choices": [
+            "It grew very tall",
+            "It fell over",
+            "It turned red"
+          ],
+          "answer": 1,
+          "explanation": "The story says the little plant fell over."
+        },
+        {
+          "skill": "detail",
+          "prompt": "How did Nina help Bo tell weeds from carrots?",
+          "choices": [
+            "She showed him how the leaves look different",
+            "She gave him a map",
+            "She painted the weeds"
+          ],
+          "answer": 0,
+          "explanation": "Nina showed him how to tell them apart by their leaves."
+        },
+        {
+          "skill": "inference",
+          "prompt": "Why did Bo save pictures of leaves in his memory?",
+          "choices": [
+            "He wanted to draw them later",
+            "He was bored",
+            "He wanted to remember which plants were weeds"
+          ],
+          "answer": 2,
+          "explanation": "The pictures helped him pull only weeds and not carrots."
+        },
+        {
+          "skill": "inference",
+          "prompt": "What did Bo learn by the end of the story?",
+          "choices": [
+            "To stay away from plants",
+            "Gardening needs patience and care",
+            "Robots cannot garden"
+          ],
+          "answer": 1,
+          "explanation": "Bo practiced every day and said gardening takes patience."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"seedling\" means:",
+          "choices": [
+            "A very young plant",
+            "A garden tool",
+            "A big tree"
+          ],
+          "answer": 0,
+          "explanation": "The seedling was a tiny plant that fell over when it got too much water."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"patience\" means:",
+          "choices": [
+            "Great speed",
+            "Staying calm while you wait",
+            "Strong muscles"
+          ],
+          "answer": 1,
+          "explanation": "Bo learned to water slowly and wait for his tomatoes to grow."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What did Bo do last in the story?",
+          "choices": [
+            "Gave Nina a ripe tomato",
+            "Poured water on a seedling",
+            "Pulled up a weed"
+          ],
+          "answer": 0,
+          "explanation": "After the tomatoes grew by summer, he picked one and gave it to Nina."
         }
       ]
     }
