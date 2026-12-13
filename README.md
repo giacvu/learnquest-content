@@ -1,16 +1,35 @@
 # LearnQuest content
 
-Optional extra questions for the Leia Super Smart app, served with GitHub Pages.
+Questions for the Leia Super Smart app, served with GitHub Pages.
 Only questions live here: no app code, no keys, no personal data.
 
-The app already has its own questions built in. A grown-up can turn on
-"Load extra questions from the internet" in the Grown-up area, and the app then
-**adds** whatever is in these files. Put only NEW questions here. A story with the same
-`id`, or a quiz question with the same `prompt`, as one built into the app is skipped.
+The app has its own questions built in. A grown-up can turn on **"Load questions from GitHub"**
+in the Grown-up area. The app then downloads these files and **merges** them with the built-in questions:
+
+- A story with the same `id`, or a quiz question with the same `prompt`, as a built-in one **replaces** the built-in one.
+  Use this to fix a mistake without an app update.
+- Everything else is **added**.
+- Math questions are added to the questions the app already makes by itself, about 3 in 10 in a quest.
 
 The app checks every question and quietly drops any that are wrong, so one typo never breaks a file.
+Each file is separate: if one is missing or broken the others still load.
 
 ## Files (`v1/`)
+
+### `math.json` (fixed math questions)
+
+```json
+{ "version": 1, "questions": [
+  { "skill": "fractions", "prompt": "What is 1/4 of 20?", "answer": 5, "wrong": [4, 10, 16],
+    "why": "20 split into 4 equal groups is 5 in each group." } ] }
+```
+
+- `skill` (optional) is one of: `place-value`, `rounding`, `add-sub`, `fractions`, `time-money`, `perimeter-area`,
+  `word-problems`, `missing-factor`, `div-facts`, `mult-easy`, `mult-mid`, `mult-hard`, `arrays`.
+  It decides which Math Mountain topic uses the question. No `skill` means a word problem.
+- `answer` and the 3 `wrong` numbers are whole numbers from 0 to 99999, all different.
+- Do not use 1, 2 or 3 times tables: the app starts at 4.
+- Put the unit in the prompt (for example "in cm"). The answer is just a number.
 
 ### `booster.json` (Hot Potato quiz questions)
 
@@ -40,5 +59,6 @@ The FIRST choice must be the right one. The app shuffles them.
 
 ## Where the app reads from
 
-`https://giacvu.github.io/learnquest-content/v1/booster.json` and `.../reading.json`
-(GitHub Pages must be turned on for this repo: Settings, Pages, Deploy from branch `main`, folder `/ (root)`).
+`https://giacvu.github.io/learnquest-content/v1/reading.json`, `.../booster.json` and `.../math.json`
+(GitHub Pages must be on: Settings, Pages, Deploy from branch `main`, folder `/ (root)`).
+The app refreshes at most every 12 hours, or when a grown-up taps "Update now".
