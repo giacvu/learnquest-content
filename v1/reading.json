@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "passages": [
+    {
+      "id": "extra-sample-1",
+      "title": "The Lost Kite",
+      "emoji": "🪁",
+      "isMystery": false,
+      "text": "On a windy Saturday, Nora took her red kite to the park. The wind pulled so hard that the string slipped out of her hands. The kite sailed over the pond and landed in a tall tree. Nora's big brother Ben found a long stick and gently lifted the kite down. Nora hugged him and said, \"Thank you! Next time I will hold on tighter.\"",
+      "questions": [
+        {
+          "skill": "detail",
+          "prompt": "What color was Nora's kite?",
+          "choices": ["Red", "Blue", "Yellow"],
+          "answer": 0,
+          "explanation": "The story says Nora took her red kite to the park."
+        },
+        {
+          "skill": "sequence",
+          "prompt": "What happened right after the string slipped out of Nora's hands?",
+          "choices": ["The kite landed in a tree", "Ben found a stick", "Nora hugged Ben"],
+          "answer": 0,
+          "explanation": "The kite sailed over the pond and landed in a tall tree."
+        },
+        {
+          "skill": "vocabulary",
+          "prompt": "In this story, the word \"gently\" means:",
+          "choices": ["Slowly and carefully", "Very loudly", "In a hurry"],
+          "answer": 0,
+          "explanation": "Ben lifted the kite down in a careful, soft way."
+        }
+      ]
+    }
+  ]
+}

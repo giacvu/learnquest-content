@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Which planet is known as the Red Planet?",
+      "choices": ["Mars", "Venus", "Jupiter"],
+      "why": "Mars looks red because its soil has a lot of rust in it."
+    }
+  ]
+}
